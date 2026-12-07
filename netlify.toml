@@ -1,3 +1,4 @@
+# Next.js sur Netlify : l'adapteur OpenNext se branche tout seul.
+# Ne pas forcer `publish = ".next"` (ancienne config fragile).
 [build]
   command = "npm run build"
-  publish = ".next"

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Syne } from "next/font/google";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SITE } from "@/lib/utils";
@@ -11,11 +12,12 @@ const inter = Inter({
   display: "swap",
 });
 
-const syne = Syne({
-  subsets: ["latin"],
+/** Syne en local — évite le bug Turbopack `next/font/google` (font queries). */
+const syne = localFont({
+  src: "../fonts/Syne-Variable.ttf",
   variable: "--font-syne",
-  weight: ["600", "700", "800"],
   display: "swap",
+  weight: "600 800",
 });
 
 export const metadata: Metadata = {
