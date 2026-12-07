@@ -1,0 +1,444 @@
+{
+  "byKind": {
+    "disparaitre": 3,
+    "meme ": 1,
+    "mot doublé": 54,
+    "plutot": 4
+  },
+  "hits": [
+    {
+      "file": "content/ailleurs-lot-intl.ts",
+      "line": 301,
+      "kind": "disparaitre",
+      "match": "disparaitre",
+      "snippet": "\"pesticides-font-disparaitre-abeilles\": ["
+    },
+    {
+      "file": "content/ailleurs-reste.ts",
+      "line": 341,
+      "kind": "disparaitre",
+      "match": "disparaitre",
+      "snippet": "\"pesticides-font-disparaitre-abeilles\": ["
+    },
+    {
+      "file": "content/visions-complements.ts",
+      "line": 412,
+      "kind": "disparaitre",
+      "match": "disparait",
+      "snippet": "'foret-disparait': {"
+    },
+    {
+      "file": "content/visions-complements.ts",
+      "line": 1152,
+      "kind": "meme ",
+      "match": "meme",
+      "snippet": "'meritocratie-meme-depart': {"
+    },
+    {
+      "file": "app/methode/page.tsx",
+      "line": 89,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<li key={step.title} className=\"rounded-3xl border border-amber/30 bg-amber/5 p-5 sm:p-6\">"
+    },
+    {
+      "file": "app/methode/page.tsx",
+      "line": 109,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<li key={rule.title} className=\"rounded-3xl border border-line bg-panel p-5 sm:p-6\">"
+    },
+    {
+      "file": "app/page.tsx",
+      "line": 36,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<li key={step.n} className=\"rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "app/page.tsx",
+      "line": 57,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-col justify-end gap-3\">"
+    },
+    {
+      "file": "app/page.tsx",
+      "line": 66,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-12 items-center justify-center rounded-full border border-line px-5 font-semibold transition hover:border-accent\""
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 72,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mt-6 flex flex-col items-start gap-3\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 78,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<p className=\"mt-5 rounded-2xl border border-[#7a5cff]/35 bg-[#7a5cff]/10 px-4 py-3 text-sm leading-relaxed text-[#d2c6ff]\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 88,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<details className=\"mt-6 rounded-3xl border border-line bg-panel/60 p-4 sm:p-5\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 135,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<section className=\"mt-10 rounded-3xl border border-amber/30 bg-amber/5 p-5 sm:p-6\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 152,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<li key={source.url} className=\"rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 186,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<article className=\"rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 195,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<article className=\"rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 208,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"mt-10 rounded-3xl border border-amber/35 bg-amber/[0.07] p-5 sm:p-7\""
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 224,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"rounded-2xl border border-line/80 bg-ink/40 px-4 py-3 sm:px-5\""
+    },
+    {
+      "file": "app/poncifs/[slug]/page.tsx",
+      "line": 248,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<article key={`${note.pays}-${note.vision}`} className=\"rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "components/catalog.tsx",
+      "line": 52,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-14 w-full rounded-2xl border border-line bg-panel pr-4 pl-12 text-base text-paper placeholder:text-mute focus:border-accent\""
+    },
+    {
+      "file": "components/catalog.tsx",
+      "line": 89,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<p className=\"mt-6 rounded-3xl border border-dashed border-line px-6 py-16 text-center text-mist\">"
+    },
+    {
+      "file": "components/debate-brief.tsx",
+      "line": 44,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"mt-8 rounded-3xl border border-accent/30 bg-white/[0.03] p-5 sm:p-6\""
+    },
+    {
+      "file": "components/debate-brief.tsx",
+      "line": 47,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-wrap items-start justify-between gap-3\">"
+    },
+    {
+      "file": "components/debate-brief.tsx",
+      "line": 68,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"brief-line rounded-2xl border border-line bg-ink/50 p-4\""
+    },
+    {
+      "file": "components/fact-chart.tsx",
+      "line": 8,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<figure className=\"rounded-3xl border border-line bg-panel p-4 sm:p-6\">"
+    },
+    {
+      "file": "components/figures-board.tsx",
+      "line": 24,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<figure className=\"rounded-3xl border border-line bg-panel p-4 sm:p-5\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 60,
+      "kind": "mot doublé",
+      "match": "grid grid",
+      "snippet": "<div className=\"mt-8 grid grid-cols-2 gap-6 border-y border-white/10 py-6 sm:max-w-xl\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 74,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-14 w-full rounded-2xl border border-line bg-panel pr-[5.75rem] pl-11 text-base text-paper shadow-[0_0_0_1px_rgba(255,255,255,0.02)] transition placeholder:text-mute focus:border-accent focus:shadow-[0_0_0_4p"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 90,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mb-5 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 102,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-full border border-line px-4 text-sm font-semibold transition hover:border-accent hover:text-paper\""
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 122,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mt-10 flex flex-col items-center gap-3 rounded-3xl border border-line bg-panel/60 px-5 py-10 text-center sm:px-6\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 122,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<div className=\"mt-10 flex flex-col items-center gap-3 rounded-3xl border border-line bg-panel/60 px-5 py-10 text-center sm:px-6\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 129,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mt-2 flex flex-col gap-3 sm:flex-row\">"
+    },
+    {
+      "file": "components/home-explorer.tsx",
+      "line": 139,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-12 items-center justify-center rounded-full border border-line px-5 font-semibold transition hover:border-accent\""
+    },
+    {
+      "file": "components/key-figure-card.tsx",
+      "line": 144,
+      "kind": "mot doublé",
+      "match": "grid grid",
+      "snippet": "<div ref={ref} className=\"grid grid-cols-10 gap-1\" aria-hidden>"
+    },
+    {
+      "file": "components/key-figure-card.tsx",
+      "line": 224,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<article className=\"flex h-full flex-col rounded-3xl border border-line bg-panel p-5\">"
+    },
+    {
+      "file": "components/poncif-card.tsx",
+      "line": 11,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"group relative flex h-full flex-col overflow-hidden rounded-3xl border border-line bg-panel p-5 transition duration-300 hover:-translate-y-1 hover:border-accent/70 hover:shadow-[0_24px_80px_-36px_rgba(142,170,"
+    },
+    {
+      "file": "components/poncif-card.tsx",
+      "line": 15,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-col items-start gap-2\">"
+    },
+    {
+      "file": "components/poncif-card.tsx",
+      "line": 27,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mt-6 flex flex-wrap gap-2\">"
+    },
+    {
+      "file": "components/poncif-card.tsx",
+      "line": 29,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<span key={theme} className=\"rounded-full border border-white/10 px-2.5 py-1 text-[11px] tracking-wide text-mute uppercase\">"
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 181,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-12 w-full min-w-0 max-w-full rounded-2xl border border-line bg-panel px-3 text-paper\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 198,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-12 w-full min-w-0 rounded-2xl border border-line bg-panel px-3 text-paper placeholder:text-mute\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 210,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-12 w-full min-w-0 rounded-2xl border border-line bg-panel px-3 text-paper placeholder:text-mute\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 222,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"w-full min-w-0 rounded-2xl border border-line bg-panel px-3 py-3 text-paper placeholder:text-mute\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 232,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-12 w-full min-w-0 rounded-2xl border border-line bg-panel px-3 text-paper\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 238,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-col gap-3 sm:flex-row\">"
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 251,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-12 items-center justify-center rounded-full border border-line px-5 text-sm font-semibold\""
+    },
+    {
+      "file": "components/report-form.tsx",
+      "line": 265,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<pre className=\"overflow-x-auto rounded-2xl border border-line bg-ink p-4 text-xs leading-relaxed whitespace-pre-wrap text-mist\">"
+    },
+    {
+      "file": "components/share-bar.tsx",
+      "line": 70,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "<div className=\"rounded-3xl border border-line bg-panel-2 p-5 sm:p-6\" aria-label={`Argumentaire pour ${title}`}>"
+    },
+    {
+      "file": "components/share-bar.tsx",
+      "line": 71,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-wrap items-end justify-between gap-3\">"
+    },
+    {
+      "file": "components/share-bar.tsx",
+      "line": 78,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap\">"
+    },
+    {
+      "file": "components/share-bar.tsx",
+      "line": 89,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-wrap gap-2\">"
+    },
+    {
+      "file": "components/share-bar.tsx",
+      "line": 115,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-12 items-center gap-2 rounded-full border border-line bg-panel px-4 text-sm font-semibold text-paper transition hover:border-accent\""
+    },
+    {
+      "file": "components/site-footer.tsx",
+      "line": 13,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<div className=\"flex flex-wrap gap-x-4 gap-y-2\">"
+    },
+    {
+      "file": "components/site-header.tsx",
+      "line": 51,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"h-9 w-9 rounded-lg border border-white/10 sm:hidden\""
+    },
+    {
+      "file": "components/site-header.tsx",
+      "line": 74,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "className=\"inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-paper transition hover:border-accent md:hidden\""
+    },
+    {
+      "file": "components/ui/button.tsx",
+      "line": 10,
+      "kind": "mot doublé",
+      "match": "border border",
+      "snippet": "line: \"border border-line bg-panel text-paper hover:border-accent hover:text-white\","
+    },
+    {
+      "file": "components/verdict-badge.tsx",
+      "line": 26,
+      "kind": "mot doublé",
+      "match": "flex flex",
+      "snippet": "<span className={cn(\"inline-flex flex-col gap-1\", className)}>"
+    },
+    {
+      "file": "lib/types.ts",
+      "line": 24,
+      "kind": "plutot",
+      "match": "plutot",
+      "snippet": "lean: \"plutot-faux\","
+    },
+    {
+      "file": "lib/types.ts",
+      "line": 30,
+      "kind": "plutot",
+      "match": "plutot",
+      "snippet": "lean: \"plutot-faux\","
+    },
+    {
+      "file": "lib/types.ts",
+      "line": 36,
+      "kind": "plutot",
+      "match": "plutot",
+      "snippet": "lean: \"plutot-vrai\","
+    },
+    {
+      "file": "lib/types.ts",
+      "line": 43,
+      "kind": "plutot",
+      "match": "plutot",
+      "snippet": "lean: \"plutot-faux\","
+    }
+  ]
+}

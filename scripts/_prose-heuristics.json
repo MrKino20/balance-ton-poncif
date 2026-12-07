@@ -1,0 +1,15 @@
+{
+  "issues": [
+    {
+      "file": "poncifs.ts",
+      "slug": "immigres-rapportent",
+      "kind": "ces → ses?",
+      "hit": "ces enfants ",
+      "title": "Les immigrés rapportent plus qu'ils ne coûtent",
+      "verdict": "partiellement-vrai",
+      "excerpt": ""
+    }
+  ],
+  "courts": 226,
+  "args": 226
+}

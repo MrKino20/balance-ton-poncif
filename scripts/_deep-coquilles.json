@@ -1,0 +1,6449 @@
+{
+  "byKind": {
+    "double espace": 891,
+    "espace avant ;": 28,
+    "Trompeur résiduel": 1
+  },
+  "hits": [
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 10,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"nucleaire-facture-europe\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 11,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"On a l'électricité la plus chère d'Europe à cause du nucléaire\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 12,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"energie\", \"economie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 13,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"électricité\", \"eurostat\", \"nucléaire\", \"facture\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 14,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"faux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 15,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 1,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 16,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 17,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat compare les prix ménages TTC par pays de l'UE (tranche DC). Ce n'est pas le prix d'un contrat français individuel.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 18,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 19,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 20,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Faux. 2e semestre 2025 : France à 0,2561 €/kWh TTC (ménages, tranche DC), soit 11,6 % sous la moyenne UE. Irlande et Allemagne sont bien plus chères. Le nucléaire n'est pas « la cause » d'un classement que la France n'o"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 21,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 22,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 23,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La phrase empile deux erreurs : la France n'a pas l'électricité ménages la plus chère d'Europe, et elle ne prouve pas une cause nucléaire.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 24,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat, 2e semestre 2025 : 0,2561 €/kWh TTC en France contre 0,2896 €/kWh en moyenne UE-27. Allemagne 0,3869 ; Irlande 0,4042.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 24,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Eurostat, 2e semestre 2025 : 0,2561 €/kWh TTC en France contre 0,2896 €/kWh en moyenne UE-27. Allemagne 0,3869 ; Irlande 0,4042.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 25,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le prix TTC mélange énergie, réseaux et taxes. Ce n'est pas un verdict sur une filière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 26,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 27,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 28,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0,256 €\", label: \"France TTC / kWh\", detail: \"Ménages tranche DC, S2 2025. Eurostat nrg_pc_204.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 29,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"−11,6 %\", label: \"Vs moyenne UE\", detail: \"Sous la moyenne UE-27 (0,290 €/kWh).\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 30,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0,404 €\", label: \"Irlande (plus cher)\", detail: \"Même période, même tranche.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 31,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Pas 1er\", label: \"Classement France\", detail: \"Environ 14e / 27 — pas « la plus chère ».\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 32,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 33,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 35,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Ce que publie Eurostat\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 36,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 37,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"La série nrg_pc_204 donne le prix moyen TTC pour les ménages de la tranche DC (2 500–4 999 kWh/an).\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 38,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Au 2e semestre 2025, la France est sous la moyenne européenne. Les pays les plus chers sont l'Irlande et l'Allemagne, pas la France.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 39,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 40,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 41,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 42,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 43,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Un ménage hors tranche DC, ou un tarif réglementé précis, peut payer autrement.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 44,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le mix (nucléaire, renouvelables, fossiles) n'est pas isolé dans ce prix TTC.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 45,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le débat utile porte sur la structure de la facture (fourniture, réseau, taxes), pas sur un classement fantôme.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 46,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 47,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 49,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Electricity prices for household consumers\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 50,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Eurostat\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 52,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"nrg_pc_204\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 53,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Prix ménages TTC, données semestrielles.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 54,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 56,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"EU household electricity prices stable in 2025\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 57,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Eurostat News\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 59,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"5 mai 2026\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 60,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Irlande et Allemagne en tête des prix élevés ; moyenne UE ~0,29 €/kWh.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 60,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Irlande et Allemagne en tête des prix élevés ; moyenne UE ~0,29 €/kWh.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 61,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 63,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Bilan électrique 2024 — synthèse\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 64,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 66,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 67,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Nucléaire 67,1 % de la production ; le prix Eurostat n'en découle pas mécaniquement.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 67,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Nucléaire 67,1 % de la production ; le prix Eurostat n'en découle pas mécaniquement.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 68,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 69,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 70,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 71,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Électricité la plus chère d'Europe à cause du nucléaire » est faux. Eurostat S2 2025 : France 0,256 €/kWh TTC, sous la moyenne UE ; Irlande et Allemagne sont plus chères. Le prix TTC n'isole pas une filière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 71,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« Électricité la plus chère d'Europe à cause du nucléaire » est faux. Eurostat S2 2025 : France 0,256 €/kWh TTC, sous la moyenne UE ; Irlande et Allemagne sont plus chères. Le prix TTC n'isole pas une filière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 72,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 74,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"on-produit-plus-rien-europe\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 75,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"On ne produit plus rien, tout vient de Chine\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 76,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"economie\", \"energie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 77,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"industrie\", \"insee\", \"eurostat\", \"chine\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 78,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"faux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 79,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 1,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 80,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 81,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat publie la valeur ajoutée manufacturière de chaque État membre. La Chine n'efface pas ces totaux.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 82,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 83,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 84,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Faux. France 2024 : 279 Md€ de valeur ajoutée manufacturière (Insee/Eurostat). UE-27 : plus de 2 500 Md€. « Plus rien » et « tout vient de Chine » sont des slogans, pas des totaux.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 85,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 86,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 87,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"L'industrie manufacturière européenne et française publie encore des centaines de milliards d'euros de valeur ajoutée.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 88,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"France 2024 : 279,3 Md€ de VA manufacturière. UE-27 : 2 552 Md€. Ce n'est pas zéro.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 89,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La part française (~11 % de la VA totale) a baissé sur longue période : ce n'est pas « plus rien ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 90,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 91,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 92,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"279 Md€\", label: \"VA manufacturière FR 2024\", detail: \"Insee / Eurostat, branche manufacturière.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 93,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"2 553 Md€\", label: \"VA manufacturière UE-27\", detail: \"Même année, prix courants.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 94,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"11,4 %\", label: \"Part dans la VA France\", detail: \"Manufacturier / valeur ajoutée totale, 2024.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 95,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"≠ 0\", label: \"« Plus rien »\", detail: \"Le slogan nie un total publié.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 96,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 97,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 99,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Des totaux, pas une disparition\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 100,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 101,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"L'Insee reprend Eurostat : en 2024, la valeur ajoutée brute de l'industrie manufacturière française atteint 279,3 milliards d'euros.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 102,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Dans l'UE-27, le total dépasse 2 500 milliards. La phrase « tout vient de Chine » ignore ces productions et les échanges intra-européens.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 103,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 104,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 105,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 106,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 107,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La part manufacturière a diminué depuis les années 1990 : le débat sur la désindustrialisation reste ouvert.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 108,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Dépendance à des importations chinoises sur certains segments ≠ « on ne produit plus rien ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 109,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Automobile, aéronautique, chimie, agroalimentaire : les branches ne se résument pas à un slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 110,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 111,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 113,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Valeur ajoutée de l'industrie manufacturière dans l'UE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 114,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 116,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2010–2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 117,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"France 279,3 Md€ en 2024 ; UE-27 2 552,6 Md€.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 117,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"France 279,3 Md€ en 2024 ; UE-27 2 552,6 Md€.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 118,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 120,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Indicateurs macroéconomiques de l'industrie manufacturière\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 121,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 123,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"Comptes nationaux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 124,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Production manufacturière en valeur toujours publiée.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 125,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 127,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Production industrielle zone euro\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 128,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 130,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"mars 2025\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 131,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Production manufacturière FR +2,4 % en 2024 vs 2021.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 132,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 133,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 134,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 135,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« On ne produit plus rien, tout vient de Chine » est faux. VA manufacturière France 2024 : 279 Md€ ; UE-27 : >2 500 Md€. La part a baissé, le total n'est pas zéro.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 135,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« On ne produit plus rien, tout vient de Chine » est faux. VA manufacturière France 2024 : 279 Md€ ; UE-27 : >2 500 Md€. La part a baissé, le total n'est pas zéro.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 136,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 138,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"eoliennes-facture-300\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 139,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les éoliennes ont fait exploser nos factures\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 140,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"energie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 141,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"éolien\", \"facture\", \"rte\", \"eurostat\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 142,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"faux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 143,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 1,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 144,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 145,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat H2 2024 : France 29,26 €/100 kWh ménages TTC ; Allemagne 39,43 (1er UE) alors que l'éolien y pèse ~28 % (Destatis). La facture mélange taxes, réseaux, prix de gros — pas « +300 % à cause des éoliennes ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 145,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Eurostat H2 2024 : France 29,26 €/100 kWh ménages TTC ; Allemagne 39,43 (1er UE) alors que l'éolien y pèse ~28 % (Destatis). La facture mélange taxes, réseaux, prix de gros — pas « +300 % à cause des éoliennes ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 146,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 147,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 148,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Faux. Aucune série Eurostat/RTE n'attribue +300 % de facture aux éoliennes. En 2024 l'éolien = 8,7 % de la production (46,8 TWh). Le prix TTC mélange bien plus que l'éolien.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 149,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 150,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 151,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Exploser de 300 % » et « à cause des éoliennes » : ni le chiffre ni la cause ne tiennent dans les séries ouvertes.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 152,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"RTE 2024 : éolien 46,8 TWh, 8,7 % du mix. Renouvelables 27,8 %. Ce n'est pas « toute la facture ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 153,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat montre des hausses et baisses semestrielles selon les pays — pas un +300 % français collé à l'éolien.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 154,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 155,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 156,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"8,7 %\", label: \"Part éolien 2024\", detail: \"46,8 TWh / 539 TWh. RTE bilan électrique.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 157,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"27,8 %\", label: \"Renouvelables\", detail: \"Record 150 TWh en 2024.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 158,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Pas 300 %\", label: \"Attribution\", detail: \"Aucune série n'impute +300 % à l'éolien.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 159,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 160,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 162,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Part réelle dans le mix\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 163,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 164,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le bilan électrique RTE 2024 fixe l'éolien à 8,7 % de la production. Le solaire à 4,6 %. Le nucléaire à 67,1 %.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 165,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"La facture ménages TTC dépend aussi des réseaux, des taxes et du prix de gros. Coller « +300 % » à une seule filière n'est pas une lecture de tableau.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 166,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 167,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 168,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 169,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 170,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le coût de soutien aux renouvelables existe dans le budget public / CSPE historique : ce n'est pas +300 % de facture.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 171,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Un fournisseur peut augmenter un prix sans que ce soit « les éoliennes ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 172,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 173,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 175,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Bilan électrique 2024 — synthèse\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 176,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 178,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 179,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Éolien 8,7 % ; renouvelables 27,8 %.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 179,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Éolien 8,7 % ; renouvelables 27,8 %.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 180,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 182,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Chiffres clés production 2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 183,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 185,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"mars 2025\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 186,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"46,8 TWh éolien ; 539 TWh total.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 186,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"46,8 TWh éolien ; 539 TWh total.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 187,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 189,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Electricity prices households\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 190,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Eurostat\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 192,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"nrg_pc_204\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 193,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Pas de série « +300 % dus à l'éolien ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 194,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 195,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 196,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 197,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Les éoliennes ont fait exploser nos factures » est faux. RTE 2024 : éolien = 8,7 % du mix. Aucune série n'attribue +300 % à cette filière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 198,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 200,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"bruxelles-interdit-usines\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 201,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Bruxelles empêche la France d'avoir une industrie\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 202,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"economie\", \"energie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 203,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"ue\", \"industrie\", \"green deal\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 204,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"faux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 205,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 1,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 206,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 207,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le droit de l'Union encadre des normes ; il ne pose pas d'interdiction générale de construire des usines.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 207,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Le droit de l'Union encadre des normes ; il ne pose pas d'interdiction générale de construire des usines.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 208,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 209,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 210,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Faux. Aucun texte de l'UE n'interdit « d'avoir des usines ». Des normes existent (environnement, aides d'État). L'industrie manufacturière UE produit encore >2 500 Md€ de VA.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 211,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 212,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 213,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Interdit d'avoir des usines » est une formule totale. Elle n'existe dans aucun traité ni règlement sous cette forme.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 214,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Les États membres accueillent des investissements industriels sous règles d'aides d'État et d'environnement — ce n'est pas une interdiction de produire.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 215,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La VA manufacturière européenne reste massive : le slogan nie le réel publié.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 216,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 217,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 218,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0 texte\", label: \"Interdiction générale\", detail: \"Aucun règlement « interdiction d'usines ».\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 219,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"2 553 Md€\", label: \"VA manufacturière UE\", detail: \"2024, Eurostat via Insee.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 220,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Normes ≠ ban\", label: \"Ce qui existe\", detail: \"Environnement, concurrence, aides d'État.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 221,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 222,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 224,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Normes et production\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 225,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 226,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"L'Union européenne publie des règles sur les émissions, les aides et le marché unique. Aucune ne s'écrit « il est interdit d'avoir des usines ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 227,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Les totaux de production manufacturière contredisent l'idée d'une Europe sans industrie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 228,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 229,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 230,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 231,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 232,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Certaines normes peuvent renchérir un projet ou le déplacer : c'est un débat de politique industrielle, pas une interdiction.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 233,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Les décisions nationales (urbanisme, fiscalité) pèsent aussi.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 234,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 235,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 237,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Valeur ajoutée manufacturière UE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 238,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 240,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 241,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Totaux incompatibles avec « plus d'usines autorisées ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 242,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 244,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Traité sur le fonctionnement de l'UE — marché intérieur\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 245,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"EUR-Lex\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 247,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"version consolidée\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 248,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Libre circulation des marchandises ; pas d'interdiction d'industrie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 248,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Libre circulation des marchandises ; pas d'interdiction d'industrie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 249,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 251,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Aides d'État — règles\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 252,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Commission européenne\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 254,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"encadrement\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 255,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Encadrement ≠ interdiction de produire.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 256,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 257,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 258,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 259,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Bruxelles empêche la France d'avoir une industrie » est faux. Aucun texte d'interdiction générale. VA manufacturière UE 2024 : >2 500 Md€. Des normes existent ; ce n'est pas un ban.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 259,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« Bruxelles empêche la France d'avoir une industrie » est faux. Aucun texte d'interdiction générale. VA manufacturière UE 2024 : >2 500 Md€. Des normes existent ; ce n'est pas un ban.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 260,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 262,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"fonctionnaires-coutent-plus-que-pib\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 263,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les fonctionnaires coûtent une fortune au pays\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 264,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"economie\", \"fiscalite\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 265,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"fonction publique\", \"dépenses\", \"insee\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 266,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"partiellement-vrai\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 267,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 3,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 268,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 269,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Eurostat : rémunérations des administrations ~10,3 % du PIB UE ; France ~12,4 % — haut, loin de « plus que le PIB ». Danemark/Finlande plus hauts. Débat de modèle, pas d'hyperbole.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 269,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Eurostat : rémunérations des administrations ~10,3 % du PIB UE ; France ~12,4 % — haut, loin de « plus que le PIB ». Danemark/Finlande plus hauts. Débat de modèle, pas d'hyperbole.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 270,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 271,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 272,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Partiellement vrai (trop absolu). Les rémunérations publiques sont un poste réel des comptes (Insee) — pas « une fortune » magique sans chiffre. Le débat utile porte sur le ratio dépenses / PIB, pas sur ce slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 273,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 274,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 275,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Une fortune » n'est pas un indicateur. Les comptes nationaux mesurent les rémunérations des administrations ; ils ne valident pas cette hyperbole.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 275,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« Une fortune » n'est pas un indicateur. Les comptes nationaux mesurent les rémunérations des administrations ; ils ne valident pas cette hyperbole.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 276,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le poids de la dépense publique se discute avec des ratios publiés — pas avec une punchline.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 277,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 278,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 279,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Impossible\", label: \"Plus que 100 % du PIB\", detail: \"Une composante ne dépasse pas le total dans ce sens.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 280,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Comptes\", label: \"Insee / Eurostat\", detail: \"Rémunérations publiques ⊂ dépenses / VA.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 281,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 282,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 284,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Définition\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 285,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 286,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le PIB mesure la production. Les salaires des administrations y entrent comme rémunération. Dire qu'ils « coûtent plus que tout le PIB » confond une part et le tout.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 287,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"On peut débattre du poids des administrations dans la dépense publique. On ne peut pas soutenir ce slogan comme un chiffre.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 288,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 289,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 290,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 291,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 292,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le ratio dépenses publiques / PIB est un autre indicateur, souvent cité autour de 55–57 % selon les conventions — ce n'est pas « les fonctionnaires > PIB ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 293,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Effectifs, statut, productivité : débats ouverts à côté de ce mensonge d'ordre de grandeur.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 294,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 295,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 297,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Le PIB et ses composantes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 298,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 300,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"méthode\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 301,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Définition du PIB et des rémunérations.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 302,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 304,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Dépenses des administrations publiques\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 305,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 307,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"comptes nationaux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 308,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Structure des dépenses ; pas un total > PIB pour les seuls salaires.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 308,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Structure des dépenses ; pas un total > PIB pour les seuls salaires.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 309,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 311,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Government finance statistics\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 312,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Eurostat\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 314,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"ESA 2010\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 315,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Cadre européen des comptes publics.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 316,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 317,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 318,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 319,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Les fonctionnaires coûtent plus que tout le PIB » est faux : une composante des comptes ne dépasse pas le PIB dans ce sens. Débattez du poids public ; pas de cette absurdité.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 319,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« Les fonctionnaires coûtent plus que tout le PIB » est faux : une composante des comptes ne dépasse pas le PIB dans ce sens. Débattez du poids public ; pas de cette absurdité.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 320,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 322,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"europe-nous-vole\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 323,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"On est les pigeons de l'Europe, on paie pour les autres\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 324,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"economie\", \"fiscalite\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 325,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"budget ue\", \"contributeur net\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 326,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"partiellement-vrai\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 327,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 3,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 328,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 329,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le budget de l'UE a des contributeurs nets et des bénéficiaires nets. Ce n'est pas « du vol » ni « juste pour les autres ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 330,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 331,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 332,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Partiellement vrai (trop absolu). La France est souvent contributrice nette au budget UE — montant réel, pas « tout notre fric ». Les fonds reviennent aussi (PAC, recherche, régions). « Vol » est un jugement, pas une li"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 333,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 334,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 335,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Il existe un solde net pour la France. Il n'équivaut ni à « on paie juste pour les autres » ni à un vol.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 336,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le budget européen finance aussi des politiques dont la France bénéficie (agriculture, R&D, cohésion partielle).\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 337,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le mot « vole » transforme une contribution multilatérale en accusation morale.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 338,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 339,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 340,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Solde net\", label: \"Existe\", detail: \"La France est souvent contributrice nette — à chiffrer année par année.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 341,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"≠ vol\", label: \"Lecture\", detail: \"Contribution ≠ confiscation criminelle.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 342,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Retours\", label: \"PAC, Horizon…\", detail: \"Des lignes reviennent aux acteurs français.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 343,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 344,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 346,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Contributeur net ≠ « juste pour les autres »\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 347,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 348,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Les documents budgétaires de l'UE et les rapports de la Cour des comptes européenne détaillent recettes et dépenses par pays.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 349,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Un solde négatif signifie que l'on verse plus que l'on reçoit en paiements directs budgétaires — pas que l'on ne reçoit rien, ni que l'argent disparaît « pour les autres » sans contrepartie de marché unique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 350,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 351,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 352,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 353,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 354,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le bénéfice du marché unique n'est pas dans le solde budgétaire net.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 355,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le montant exact du solde varie selon les années et la méthode.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 356,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Souhaiter renégocier la contribution est un choix politique, pas un constat de vol.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 357,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 358,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 360,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"EU budget — revenue and expenditure\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 361,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Commission européenne\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 363,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"budget pluriannuel\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 364,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Structure du budget ; contributeurs et bénéficiaires.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 364,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Structure du budget ; contributeurs et bénéficiaires.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 365,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 367,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Rapports sur le budget de l'UE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 368,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Cour des comptes européenne\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 370,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"rapports annuels\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 371,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Contrôle des dépenses.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 372,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 374,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Contribution française au budget de l'UE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 375,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Vie-publique.fr\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 377,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"fiche\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 378,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Ordre de grandeur et mécanismes.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 379,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 380,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 381,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 382,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« L'Europe nous vole, on paie juste pour les autres » est partiellement vrai (trop absolu). Solde net réel ≠ vol, et des retours existent (PAC, R&D). Débattez de la contribution ; pas du complot.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 382,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« L'Europe nous vole, on paie juste pour les autres » est partiellement vrai (trop absolu). Solde net réel ≠ vol, et des retours existent (PAC, R&D). Débattez de la contribution ; pas du complot.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 383,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 385,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"sans-nucleaire-noir\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 386,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Sans le nucléaire, on serait dans le noir\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 387,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"energie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 388,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"nucléaire\", \"rte\", \"blackout\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 389,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"partiellement-vrai\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 390,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 3,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 391,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 392,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Destatis 2024 : Allemagne à 0 % nucléaire, ~503 TWh produits (charbon encore ~21 %). Preuve qu'on peut vivre sans nucléaire électrique — pas qu'on est « dans le noir », ni que le mix FR (67 % nucléaire) se copie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 393,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 394,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 395,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Partiellement vrai (trop absolu). Le nucléaire = 67 % de la prod 2024 : majeur, pas une preuve d'obscurité immédiate « sans lui ». Les scénarios RTE étudient des mixes ; ils ne valident pas ce slogan d'apocalypse.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 395,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Partiellement vrai (trop absolu). Le nucléaire = 67 % de la prod 2024 : majeur, pas une preuve d'obscurité immédiate « sans lui ». Les scénarios RTE étudient des mixes ; ils ne valident pas ce slogan d'apocalypse.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 396,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 397,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 398,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le nucléaire est central dans le mix français (67,1 % en 2024). En faire une bascule immédiate « dans le noir » saute l'analyse de système.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 399,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"RTE publie des trajectoires avec plus ou moins de nucléaire et de renouvelables. Aucune ne s'écrit comme ce slogan de comptoir.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 400,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 401,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 402,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"67,1 %\", label: \"Nucléaire 2024\", detail: \"361,7 TWh / 539 TWh. RTE.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 403,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"95 %\", label: \"Bas-carbone\", detail: \"Nucléaire + renouvelables.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 404,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Scénarios\", label: \"RTE\", detail: \"Des mixes alternatifs sont modélisés — pas le slogan.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 405,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 406,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 408,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Poids réel, phrase absolue\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 409,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 410,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Retirer 67 % de la production sans substitution serait un choc. Ce n'est pas ce que dit « on serait déjà dans le noir » comme fait accompli.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 411,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le débat technique porte sur le rythme, le coût et la sécurité d'approvisionnement des trajectoires — pas sur une nuit permanente.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 412,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 413,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 414,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 415,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 416,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La dépendance au nucléaire est un fait de système français.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 417,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Intermittence des renouvelables, stockage, imports : angles encore ouverts.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 418,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 419,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 421,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Bilan électrique 2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 422,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 424,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 425,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"67,1 % nucléaire.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 426,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 428,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Futurs énergétiques\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 429,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 431,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"prospectives\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 432,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Scénarios de mix, pas le slogan « déjà dans le noir ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 433,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 435,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Chiffres clés production\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 436,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"RTE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 438,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 439,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Volumes par filière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 440,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 441,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 442,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 443,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Sans le nucléaire, on serait dans le noir » est partiellement vrai (trop absolu). 67 % du mix : poids majeur. Les scénarios RTE discutent des trajectoires ; pas cette apocalypse de comptoir.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 443,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"« Sans le nucléaire, on serait dans le noir » est partiellement vrai (trop absolu). 67 % du mix : poids majeur. Les scénarios RTE discutent des trajectoires ; pas cette apocalypse de comptoir.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 444,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 446,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"sortir-ue-plus-riches\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 447,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Si on sortait de l'UE, on serait plus riches\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 448,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"economie\", \"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 449,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"ue\", \"brexit\", \"commerce\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 450,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 451,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 4,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 452,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 453,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le Royaume-Uni après le Brexit fournit des séries, pas une preuve que « la France serait forcément plus riche ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 454,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 455,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 456,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Non établi. Aucune série ne prouve qu'une sortie française ferait « forcément » monter le niveau de vie. C'est un pari politique présenté comme une évidence.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 457,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 458,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 459,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Forcément plus riches » est une prédiction absolue. Elle n'est pas un résultat de tableau.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 460,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des études d'impact existent dans les deux sens ; aucune ne clôt le « forcément ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 460,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Des études d'impact existent dans les deux sens ; aucune ne clôt le « forcément ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 461,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : le slogan vend une certitude là où il n'y a qu'un scénario contesté.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 462,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 463,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 464,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0 preuve\", label: \"« Forcément »\", detail: \"Aucune série ne garantit un enrichissement.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 465,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Pari\", label: \"Nature\", detail: \"Choix politique, pas mesure.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 466,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 467,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 469,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Ce qui n'est pas mesuré\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 470,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 471,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le PIB, les salaires et le commerce extérieur français sont mesurés dans l'UE. L'effet net d'une sortie hypothétique n'est pas un chiffre officiel français publié comme fait.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 472,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Comparer au Royaume-Uni exige des périmètres (commerce, migration, réglementation) que le slogan ignore.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 473,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 474,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 475,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 476,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 477,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Souhaiter quitter l'UE est un jugement politique légitime à débattre.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 478,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le slogan devient trompeur dès qu'il promet un enrichissement certain.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 478,
+      "kind": "Trompeur résiduel",
+      "match": "trompeur",
+      "snippet": "\"Le slogan devient trompeur dès qu'il promet un enrichissement certain.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 479,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 480,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 482,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Solde de la balance commerciale en biens\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 483,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Douanes / Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 485,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"séries annuelles\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 486,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Échanges actuels ; pas l'effet d'une sortie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 486,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Échanges actuels ; pas l'effet d'une sortie.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 487,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 489,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"UE — marché intérieur\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 490,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"EUR-Lex\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 492,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"TFUE\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 493,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Cadre juridique actuel.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 494,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 495,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 496,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 497,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« On sort et on sera forcément plus riches » n'est pas établi. C'est un pari vendu comme une certitude. Aucune série française ne valide le « forcément ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 498,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 500,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"teletravail-tue-productivite\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 501,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Le télétravail a tué la productivité\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 502,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"travail\", \"economie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 503,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"télétravail\", \"productivité\", \"dares\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 504,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 505,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 4,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 506,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 507,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"OCDE (enquête managers/salariés, 25 pays) : jugement globalement positif ; productivité perçue en hausse chez une majorité de managers, avec risque de baisse si télétravail excessif. Dosage 2–3 j/semaine souvent cité — "
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 507,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"OCDE (enquête managers/salariés, 25 pays) : jugement globalement positif ; productivité perçue en hausse chez une majorité de managers, avec risque de baisse si télétravail excessif. Dosage 2–3 j/semaine souvent cité — "
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 508,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 509,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 510,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Non établi. La productivité française a des séries longues ; aucune ne conclut « le télétravail a définitivement tué ». Formule totale sans preuve unique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 510,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Non établi. La productivité française a des séries longues ; aucune ne conclut « le télétravail a définitivement tué ». Formule totale sans preuve unique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 511,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 512,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 513,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Définitivement tué » ferme un débat empirique encore ouvert (secteurs, mesures, période).\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 514,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des travaux Dares / Insee existent sur le télétravail ; ils ne portent pas ce verdict funèbre.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 514,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Des travaux Dares / Insee existent sur le télétravail ; ils ne portent pas ce verdict funèbre.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 515,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 516,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 517,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Pas ce verdict\", label: \"Séries productivité\", detail: \"Aucun libellé officiel « tué par le télétravail ».\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 518,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Hétérogène\", label: \"Effets\", detail: \"Selon métiers et mesures.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 519,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 520,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 522,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Ce que les stats ne disent pas\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 523,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 524,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"La productivité horaire est publiée. Son lien causal exclusif au télétravail n'est pas un résultat officiel unique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 525,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le slogan transforme une inquiétude managériale en constat national définitif.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 526,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 527,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 528,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 529,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 530,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Certains secteurs peuvent perdre en coordination ; d'autres gagner en temps de trajet.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 530,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "\"Certains secteurs peuvent perdre en coordination ; d'autres gagner en temps de trajet.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 531,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Mesurer la productivité du tertiaire reste délicat.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 532,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 533,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 535,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Productivité du travail\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 536,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 538,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"séries\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 539,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Productivité ; pas l'imputation « télétravail a tué ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 539,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Productivité ; pas l'imputation « télétravail a tué ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 540,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 542,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Télétravail\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 543,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Dares\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 545,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"enquêtes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 546,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Pratiques de télétravail ; pas le slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 546,
+      "kind": "espace avant ;",
+      "match": " ;",
+      "snippet": "note: \"Pratiques de télétravail ; pas le slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 547,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 548,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 549,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 550,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Le télétravail a définitivement tué la productivité » n'est pas établi. Aucune série ne porte ce verdict. C'est une punchline, pas une mesure.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 551,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 553,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"boomers-tout-vole\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 554,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les boomers ont tout pris, les jeunes n'auront rien\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 555,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\", \"economie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 556,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"générations\", \"logement\", \"retraites\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 557,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 558,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 559,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 560,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"OCDE / comptes générationnels : les transferts publics nets varient selon l'âge et le pays. Aucune série ne valide « les boomers ont tout pris » comme solde unique — débat de répartition, pas de verdict magique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 561,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 562,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 563,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur déguisé en fait. Aucune série ne « prouve un vol » générationnel. Des écarts existent (logement, patrimoine) : ce n'est pas un tribunal moral.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 564,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 565,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 566,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : « volé » + « c'est un fait » colle une accusation pénale sur des écarts statistiques.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 567,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"On peut documenter le prix du logement, le patrimoine médian par âge, le taux de remplacement des retraites — sans valider le slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 568,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le débat constructif pose des indicateurs. Ce poncif pose une culpabilité collective.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 569,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 570,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 571,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Jugement\", label: \"« Volé »\", detail: \"Mot moral, pas une ligne Insee.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 572,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Écarts ≠ vol\", label: \"Ce qui existe\", detail: \"Logement, patrimoine : séries possibles à côté.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 573,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 574,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 576,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Accusation, pas mesure\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 577,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 578,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"L'Insee publie patrimoine et niveaux de vie par âge. Aucun tableau ne s'intitule « vol des boomers ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 579,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Transformer un écart en crime collectif ferme le débat sur le logement, les salaires d'entrée ou les retraites.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 580,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 581,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 582,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 583,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 584,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le coût du logement pour les primo-accédants est un vrai sujet chiffrable.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 585,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La solidarité intergénérationnelle via les retraites est un autre débat — pas ce slogan.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 586,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 587,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 589,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Patrimoine et endettement des ménages en 2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 590,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 592,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"enquête HVP 2023-2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 593,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Patrimoine par âge ; pas un « vol ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 594,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 596,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Indices Notaires-Insee des prix des logements anciens\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 597,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee / Notaires\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 599,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"série CVS\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 600,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Évolution des prix ; autre fiche possible.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 601,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 602,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 603,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 604,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Les boomers ont tout pris, les jeunes n'auront rien » est un jugement stérile. Des écarts se mesurent ; le « vol » ne se trouve dans aucune série. Sortez du tribunal générationnel.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 605,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 607,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"jeunes-tous-feignants\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 608,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les jeunes ne veulent plus travailler, ils préfèrent les aides\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 609,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\", \"travail\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 610,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"jeunes\", \"emploi\", \"rsa\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 611,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 612,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 613,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 614,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"OCDE Employment Outlook : taux d'emploi des jeunes et NEET varient fortement. Aucun tableau ne dit « les jeunes préfèrent les aides » comme loi. Débat sur insertion et qualité d'emploi.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 615,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 616,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 617,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur total (« tous »). Contredit par l'existence même de l'emploi salarié jeune et des formations. Aucune série ne valide « tous feignants ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 618,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 619,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 620,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : le « tous » est déjà une imposture statistique. Un taux de chômage ou de NEET n'égale pas une essence morale.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 621,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des jeunes travaillent, étudient, créent. Le slogan les efface pour une punchline de bar.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 622,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 623,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 624,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"« Tous »\", label: \"Mot interdit en stats\", detail: \"Aucun universel moral n'est une série.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 625,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Jugement\", label: \"Feignant\", detail: \"Qualificatif, pas un indicateur.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 626,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 627,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 629,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Universel absurde\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 630,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 631,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Dès qu'un seul jeune travaille, « tous feignants » est faux comme universel. Or des millions d'emplois et d'inscriptions scolaires existent.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 632,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"On peut parler du taux d'emploi des 15–24 ans. On ne peut pas recycler ça en mépris collectif.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 633,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 634,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 635,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 636,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 637,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le chômage des jeunes et le décrochage sont des sujets chiffrables.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 638,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Ce poncif n'aide pas : il humilie au lieu d'ouvrir un critère.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 639,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 640,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 642,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Actifs de 15 à 29 ans — Formations et emploi\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 643,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 645,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2023\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 646,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Taux d'emploi / chômage des jeunes — pas « feignants ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 647,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 649,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Part des jeunes 15-29 ans ni en emploi ni en formation (NEET)\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 650,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 652,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"série CVS\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 653,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Part hors emploi et formation ; autre débat.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 654,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 655,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 656,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 657,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Les jeunes sont tous des feignants assistés » est un jugement stérile. Le « tous » casse toute série. Parlez d'emploi ou de formation ; pas de mépris collectif.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 658,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 660,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"ecologie-religion-bobos\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 661,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"L'écologie, c'est une religion de bobos\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 662,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"environnement\", \"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 663,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"climat\", \"écologie\", \"jugement\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 664,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 665,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 666,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 667,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"IPCC / AIE : le constat climatique et énergétique est scientifique, pas une « religion ». Les préférences de mode de vie (urbain, aisé) existent — elles ne transforment pas le forçage CO₂ en opinion.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 668,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 669,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 670,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur. Le GIEC et le Haut conseil pour le climat publient des faits physiques ; « religion de bobos » n'y figure pas. Slogan qui évite le débat sur les émissions.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 671,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 672,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 673,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : on remplace des séries (émissions, températures, expositions) par une sociologie de comptoir.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 674,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Haïr « le peuple » n'est pas un résultat scientifique. C'est une accusation pour ne pas parler des tonnes de CO₂.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 675,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 676,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 677,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Pas une série\", label: \"« Religion de bobos »\", detail: \"Aucun institut ne mesure ça.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 678,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Séries à côté\", label: \"Émissions, climat\", detail: \"Citez-les si vous voulez débattre.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 679,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 680,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 682,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Éviter le fond\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 683,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 684,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Les publications climatiques mesurent des grandeurs physiques et des inventaires d'émissions.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 685,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Traiter ça comme une secte de classe évite d'ouvrir le débat sur coûts, calendrier et justice — justement le débat utile.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 686,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 687,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 688,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 689,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 690,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des politiques climatiques peuvent être mal conçues ou mal redistribuées : critique légitime, chiffrable.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 691,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Ce poncif ne critique pas une mesure : il insultait une intention.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 692,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 693,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 695,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Haut conseil pour le climat\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 696,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"HCC\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 698,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"rapports\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 699,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Suivi de la trajectoire française.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 700,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 702,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Inventaire des émissions de GES\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 703,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Citepa / SDES\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 705,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"inventaires\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 706,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Tonnes, pas « bobos ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 707,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 708,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 709,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 710,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« L'écologie c'est une religion de bobos » est un jugement stérile. Les séries climatiques existent. Ce slogan sert à ne pas les ouvrir.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 711,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 713,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"critiquer-mon-camp-mal\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 714,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Critiquer mon camp, c'est faire le jeu de l'ennemi\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 715,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 716,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"polarisation\", \"morale\", \"débat\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 717,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 718,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 719,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: [],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 720,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 721,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur pur. Aucun indicateur ne place un camp « objectivement » du côté du Mal. C'est l'anti-débat : la critique devient preuve de culpabilité.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 722,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 723,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 724,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : ce poncif transforme le désaccord en péché. Il n'y a rien à vérifier, donc rien à apprendre.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 725,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Un débat public a besoin de critères (chiffres, textes, conséquences). Ici le critère est l'appartenance.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 726,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 727,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 728,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0 critère\", label: \"« Objectivement »\", detail: \"Le mot est usurpé : aucun objet mesuré.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 729,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Anti-méthode\", label: \"Effet\", detail: \"Ferme toute vérification.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 730,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 731,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 733,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Pas de série possible\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 734,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 735,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"« Le Mal » n'est pas une variable Insee. « Mon camp » non plus.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 736,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Dès qu'une phrase se protège ainsi, elle sort du fact-checking et entre dans le catéchisme.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 737,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 738,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 739,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 740,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 741,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des actes illégaux se jugent au pénal, pas au slogan de camp.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 742,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La fidélité partisane est un choix ; elle n'est pas une vérité scientifique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 743,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 744,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 746,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Déclaration de 1789 — articles 10 et 11\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 747,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Conseil constitutionnel\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 749,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"1789\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 750,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Opinion et communication : cadre juridique, pas un camp du Mal.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 751,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 752,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 753,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 754,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Critiquer mon camp = être du Mal » n'est pas établi : c'est un jugement stérile. Aucun critère vérifiable. C'est l'inverse d'un débat.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 755,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 757,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"democratie-arnaque-chef\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 758,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"La démocratie ne marche plus, il faut un vrai chef\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 759,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 760,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"démocratie\", \"élections\", \"institutions\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 761,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 762,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 763,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: [],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 764,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 765,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur. Les élections françaises sont organisées et contrôlées ; « arnaque » n'est pas un résultat d'urne. « Chef fort » est une préférence de régime, pas un fait.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 766,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 767,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 768,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : on liquéfie institutions et contrôles en une punchline autoritaire.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 769,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"On peut critiquer un scrutin, une abstention, un mode de scrutin — avec des chiffres. Pas avec « arnaque » + « chef fort ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 770,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 771,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 772,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Préférence\", label: \"« Chef fort »\", detail: \"Choix de régime, pas mesure.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 773,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Accusation\", label: \"« Arnaque »\", detail: \"Sans preuve de fraude généralisée.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 774,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 775,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 777,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Institutions vs slogan\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 778,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 779,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le code électoral, le Conseil constitutionnel et les procès-verbaux de bureaux de vote existent.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 780,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Une fraude locale éventuelle se traite au cas par cas. Elle ne convertit pas la démocratie en « arnaque » totale.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 781,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 782,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 783,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 784,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 785,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"La fiche « élections truquées » traite déjà le complot électoral.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 786,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le débat sur le régime présidentiel / parlementaire est politique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 787,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 788,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 790,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Conseil constitutionnel — élections\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 791,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Conseil constitutionnel\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 793,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"contentieux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 794,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Contrôle des élections nationales.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 795,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 797,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Code électoral\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 798,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Légifrance\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 800,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"en vigueur\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 801,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Règles du scrutin.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 802,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 803,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 804,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 805,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« La démocratie c'est une arnaque, il faut un chef fort » est un jugement stérile. Préférence de régime ≠ constat. Aucune série ne valide l'arnaque totale.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 806,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 808,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"etat-forcement-pourri\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 809,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Tout ce que fait l'État est forcément inefficace\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 810,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\", \"economie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 811,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"État\", \"services publics\", \"jugement\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 812,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 813,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 814,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 815,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"OCDE Government at a Glance / Eurostat : efficacité et satisfaction varient selon les services. « Tout ce que fait l'État est inefficace » n'a pas de série. Débat sur quels services, quels indicateurs.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 816,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 817,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 818,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement total. Routes, écoles, hôpitaux, justice, stats publiques existent. « Tout » + « forcément pourri » n'est pas une évaluation : c'est un refus de critère.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 819,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 820,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 821,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : dès qu'un service public fonctionne pour quelqu'un, l'universel tombe. Le slogan refuse toute nuance pour rester confortable.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 822,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"On peut auditer un ministère, un coût, un dysfonctionnement. Pas « tout » d'un coup.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 823,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 824,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 825,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"« Tout »\", label: \"Universel\", detail: \"Incompatible avec toute série partielle.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 826,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"« Forcément »\", label: \"Mot magique\", detail: \"Remplace l'évaluation.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 827,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 828,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 830,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Évaluer ≠ maudire\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 831,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 832,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"La Cour des comptes publie des audits. Les comptes nationaux mesurent la production des APU.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 833,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Ces outils servent à juger des politiques. Le poncif sert à ne plus juger : tout est déjà « pourri ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 834,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 835,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 836,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 837,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 838,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des gaspillages et échecs publics sont documentés.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 839,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Ce n'est pas une licence pour l'absolutisme anti-État.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 840,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 841,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 843,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Cour des comptes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 844,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Cour des comptes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 846,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"rapports\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 847,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Audits : l'inverse du « forcément » sans lecture.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 848,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 850,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Comptes des administrations publiques\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 851,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 853,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"comptes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 854,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Dépenses et production publiques.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 855,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 856,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 857,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 858,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Tout ce qui vient de l'État est forcément pourri » est un jugement stérile. Auditez une politique ; n'inventez pas un universel confortable.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 859,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 861,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"migrants-tous-argent-gratuit\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 862,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Ils viennent juste pour les aides\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 863,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"immigration\", \"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 864,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"immigration\", \"aides\", \"emploi\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 865,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"faux\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 866,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 2,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 867,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 868,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"OCDE International Migration Outlook : motifs de migration = travail, famille, asile, études. « Juste pour les aides » n'est pas le motif dominant dans les enquêtes standard.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 869,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 870,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 871,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Faux. Le « tous » est déjà contredit par l'emploi salarié immigré publié par l'Insee. Motifs de séjour, travail, famille, asile : ce n'est pas « l'argent gratuit » pour une population entière.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 872,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 873,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 874,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Universel insultant et faux : des immigrés occupent des emplois, paient des cotisations, ont d'autres motifs de séjour que les prestations.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 875,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"On peut débattre du solde net budgétaire (autre fiche). Pas de cette essence « tous pour l'argent gratuit ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 876,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 877,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 878,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Faux\", label: \"Universel « tous »\", detail: \"Contredit par l'emploi immigré.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 879,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Motifs\", label: \"Séjour\", detail: \"Travail, famille, asile… pas un motif unique.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 880,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 881,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 883,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Emploi et motifs\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 884,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 885,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"L'Insee et la Dares publient l'emploi des immigrés et descendants. Une population au travail n'est pas « tous là pour l'argent gratuit ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 886,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Les titres de séjour du ministère de l'Intérieur distinguent des motifs. Le slogan les écrase.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 887,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 888,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 889,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 890,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 891,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Fraudes individuelles existent dans toute population : elles ne fondent pas un universel.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 892,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le débat sur les conditions d'accès aux prestations reste politique et juridique.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 893,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 894,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 896,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Immigrés et descendants d'immigrés — emploi et niveaux de vie\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 897,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 899,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"références\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 900,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Emploi, niveaux de vie : pas « tous pour l'aide ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 901,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 903,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Titres de séjour\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 904,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Ministère de l'Intérieur\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 906,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"statistiques\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 907,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Motifs de séjour.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 908,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 910,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Emploi des immigrés\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 911,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Dares\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 913,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"enquêtes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 914,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Participation au marché du travail.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 915,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 916,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 917,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 918,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Ils viennent juste pour les aides » est faux. L'emploi immigré et la diversité des motifs de séjour contredisent le « tous ». Débattez des règles ; pas de cette essence.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 919,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 921,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"riches-exproprier-vol\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 922,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les grandes fortunes, c'est du vol\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 923,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"fiscalite\", \"economie\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 924,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"patrimoine\", \"expropriation\", \"jugement\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 925,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 926,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 927,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: [],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 928,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 929,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement de valeur. Le droit de propriété est constitutionnel ; « fortune = vol » n'est pas un résultat fiscal. On peut taxer davantage : ce n'est pas la même phrase.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 930,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 931,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 932,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : on glisse d'un débat fiscal (taux, assiette) vers une criminalisation morale de la richesse.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 933,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"L'Insee mesure le patrimoine. Elle ne le qualifie pas de butin.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 934,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 935,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 936,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Jugement\", label: \"« Vol »\", detail: \"Pas une catégorie fiscale.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 937,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Choix\", label: \"Exproprier\", detail: \"Préférence politique radicale, pas un fait.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 938,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 939,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 941,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Fiscalité ≠ tribunal\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 942,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 943,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Impôt sur le revenu, IFI, droits de succession : des outils existent pour prélever.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 944,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Les appeler « restitution d'un vol » change la nature du débat : on quitte le chiffrage pour l'anathème.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 945,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 946,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 947,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 948,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 949,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Fraudes et optimisations illégales se traitent au droit.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 950,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Le niveau souhaitable d'imposition du patrimoine reste un choix.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 951,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 952,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 954,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Déclaration de 1789 — propriété\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 955,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Conseil constitutionnel\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 957,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"1789\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 958,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Article 17 : propriété comme droit.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 959,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 961,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Distribution du patrimoine des ménages\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 962,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Insee\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 964,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"2024\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 965,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Distribution du patrimoine.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 966,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 967,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 968,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 969,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Les riches expropriés, fortune = vol » est un jugement stérile. Taxer est un débat chiffrable ; traiter la richesse comme un crime collectif n'en est pas un.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 970,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 972,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "slug: \"medias-tous-menteurs\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 973,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "title: \"Les médias officiels mentent tous\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 974,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "themes: [\"societe\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 975,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "tags: [\"médias\", \"confiance\", \"jugement\"],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 976,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "verdict: \"non-etabli\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 977,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "solidity: 5,"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 978,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "international: [],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 979,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaireCourt:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 980,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Jugement circulaire. « Tous mentent » sauf l'exception confortable : aucun critère externe. L'Arcom et les corrections de presse existent ; ce n'est pas la thèse du mensonge total.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 981,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "reviewed: \"2026-11-26\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 982,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "summary: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 983,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Pointer du doigt : le poncif est infalsifiable — toute source adverse « ment », toute source amie « révèle ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 984,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"C'est l'opposé d'une méthode : on ne peut plus confronter une phrase à une publication.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 985,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 986,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "figures: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 987,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"Circulaire\", label: \"Logique\", detail: \"L'exception choisie prouve la règle.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 988,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "{ value: \"0 test\", label: \"Falsifiabilité\", detail: \"Rien ne peut contredire le slogan.\" },"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 989,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 990,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "facts: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 992,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "heading: \"Méthode vs confort\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 993,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "paragraphs: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 994,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Une erreur de presse se corrige. Une manipulation se documente. Un mensonge généralisé « sauf mon média » n'est pas une preuve : c'est une identité.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 995,
+      "kind": "double espace",
+      "match": "          ",
+      "snippet": "\"Le site compare des phrases à des sources primaires — précisément pour sortir de ce piège.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 996,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 997,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 998,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 999,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "limits: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1000,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Des médias se trompent ou orientent. La critique source par source reste utile.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1001,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"Ce poncif empêche la critique utile.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1002,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1003,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "sources: ["
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1005,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Arcom\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1006,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Arcom\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1008,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"régulation\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1009,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Régulation audiovisuelle ; pas le complot total.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1010,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1012,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "title: \"Déontologie de la presse — chartes\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1013,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "publisher: \"Conseil de déontologie journalistique (repères)\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1015,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "date: \"cadre\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1016,
+      "kind": "double espace",
+      "match": "        ",
+      "snippet": "note: \"Des règles existent ; elles ne valident pas « tous mentent sauf les miens ».\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1017,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "},"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1018,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "],"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1019,
+      "kind": "double espace",
+      "match": "    ",
+      "snippet": "argumentaire:"
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1020,
+      "kind": "double espace",
+      "match": "      ",
+      "snippet": "\"« Tous les médias mentent sauf les miens » est un jugement circulaire stérile. Aucun test possible. Ouvrez une source primaire ; sortez du club.\","
+    },
+    {
+      "file": "poncifs-caricatures.ts",
+      "line": 1021,
+      "kind": "double espace",
+      "match": "  ",
+      "snippet": "},"
+    }
+  ]
+}

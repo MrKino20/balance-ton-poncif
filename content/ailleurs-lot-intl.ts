@@ -1,0 +1,330 @@
+import type { Ailleurs } from "@/lib/types";
+
+/**
+ * Lot international 2026-11 : trous prioritaires + sujets universels.
+ * Règle : bio/santé/énergie/climat → faits universels possibles ;
+ * modèles / institutions → débat (« ça marche ailleurs »), jamais copié-collé.
+ */
+export const AILLEURS_LOT_INTL: Record<string, Ailleurs[]> = {
+  "eoliennes-facture-300": [
+    {
+      pays: "Allemagne",
+      vision: "Beaucoup d'éolien n'empêche pas un prix élevé",
+      fait: "Destatis 2024 : éolien ~28 % de la production brute allemande. Eurostat, 2e semestre 2024 : prix ménages TTC Allemagne 39,43 €/100 kWh — le plus haut de l'UE. L'éolien y est massif ; la facture y est aussi haute. Ça ne prouve pas que l'éolien « fait » +300 % en France.",
+      url: "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250506-2",
+      publisher: "Eurostat (prix) / Destatis (mix)",
+      date: "H2 2024 / année 2024",
+    },
+    {
+      pays: "France vs UE",
+      vision: "La France n'est pas le sommet de la facture UE",
+      fait: "Même livraison Eurostat : France 29,26 €/100 kWh, moyenne UE 28,72. L'Allemagne est au-dessus. Aucune ligne n'attribue un +300 % français à l'éolien (8,7 % du mix RTE 2024).",
+      url: "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=fr",
+      publisher: "Eurostat, nrg_pc_204",
+      date: "2e semestre 2024",
+    },
+  ],
+  "sans-nucleaire-noir": [
+    {
+      pays: "Allemagne",
+      vision: "Zéro nucléaire n'égale pas le blackout permanent",
+      fait: "Destatis : nucléaire allemand à 0 % en 2024 (arrêt avril 2023). Le pays a produit ~503 TWh brut la même année — charbon, gaz, renouvelables. Ce n'est pas « dans le noir ». Ce n'est pas non plus le mix français à 67 % nucléaire.",
+      url: "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Energy/Production/Tables/gross-electricity-production.html",
+      publisher: "Destatis",
+      date: "2024",
+    },
+    {
+      pays: "Allemagne",
+      vision: "Sortir du nucléaire n'efface pas le charbon",
+      fait: "Même table 2024 : lignite + charbon encore ~21 % de la production brute. Le voisin montre qu'on peut vivre sans nucléaire électrique — pas qu'on obtient 100 % renouvelable ni le même carbone que la France.",
+      url: "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Energy/Production/Tables/gross-electricity-production.html",
+      publisher: "Destatis",
+      date: "2024",
+    },
+  ],
+  "teletravail-tue-productivite": [
+    {
+      pays: "OCDE (25 pays)",
+      vision: "Les managers ne décrivent pas une productivité « tuée »",
+      fait: "Enquête OCDE Global Forum on Productivity : ~63 % des managers et ~74 % des salariés jugent positivement l'expérience télétravail (performance / bien-être). Plus de 60 % des managers estiment que la productivité a augmenté. Ce n'est pas une preuve française — c'est un signal contre le slogan absolu.",
+      url: "https://www.oecd.org/en/publications/the-role-of-telework-for-productivity-during-and-post-covid-19_7fe47de2-en.html",
+      publisher: "OCDE",
+      date: "2021 (enquête 25 pays)",
+    },
+    {
+      pays: "OCDE",
+      vision: "Trop de télétravail peut coûter — le dosage compte",
+      fait: "L'OCDE écrit aussi que la productivité peut baisser quand le télétravail devient excessif (équipe, créativité). L'idéal cité tourne autour de 2–3 jours / semaine. Le débat utile : intensité et organisation — pas « tué ».",
+      url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/09/the-surge-of-teleworking-a-new-tool-for-local-development_6b88f7da/5eb3b9f2-en.pdf",
+      publisher: "OCDE",
+      date: "2023",
+    },
+  ],
+  "fonctionnaires-coutent-plus-que-pib": [
+    {
+      pays: "Union européenne",
+      vision: "Les rémunérations publiques sont une part du PIB, pas le PIB",
+      fait: "Eurostat : compensation of employees des administrations ~10,3 % du PIB en UE-27 (2025). France autour de 12,4 % — haut dans le classement, loin de « plus que le PIB ». Danemark / Finlande sont plus hauts encore.",
+      url: "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en",
+      publisher: "Eurostat, gov_10a_main",
+      date: "2025",
+    },
+    {
+      pays: "Allemagne",
+      vision: "Un voisin plus bas n'efface pas le service rendu",
+      fait: "Allemagne ~8,5 % du PIB sur le même indicateur. L'écart ouvre un débat de modèle (périmètre des services, externalisation). Il ne valide pas le slogan « fortune magique » ni un copié-collé du ratio allemand.",
+      url: "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en",
+      publisher: "Eurostat",
+      date: "2025",
+    },
+  ],
+  "fraude-sociale-plus-fiscale": [
+    {
+      pays: "Union européenne",
+      vision: "Le fiscal a déjà un « trou » mesuré en milliards",
+      fait: "Commission européenne : VAT compliance gap UE 2023 ≈ 128 Md€ (9,5 % du VTTL). Ce n'est pas toute la fraude fiscale, ni la France seule — mais ça montre qu'un stock fiscal estimé existe à l'échelle UE, alors que le slogan pretend souvent le contraire.",
+      url: "https://taxation-customs.ec.europa.eu/taxation/vat/fight-against-vat-fraud/vat-gap_en",
+      publisher: "Commission européenne, VAT Gap",
+      date: "2023",
+    },
+    {
+      pays: "OCDE",
+      vision: "Comparer social et fiscal exige la même méthode",
+      fait: "L'OCDE (Tax Administration) rappelle la distinction compliance gap / policy gap. Sans estimation nationale du stock fiscal comparable au HCFiPS social, on ne peut pas « prouver » que le social dépasse le fiscal. Le débat avance avec des méthodes — pas avec le slogan.",
+      url: "https://www.oecd.org/en/publications/tax-administration-2024_2d5fba9c-en/full-report/component-17.html",
+      publisher: "OCDE, Tax Administration 2024",
+      date: "2024",
+    },
+  ],
+  "zfe-interdit-pauvres": [
+    {
+      pays: "Londres",
+      vision: "Une LEZ peut baisser la pollution sans être une caste",
+      fait: "Rapport ULEZ Londres (1 an, extension 2023) : NO₂ roadside estimé −27 % vs scénario sans ULEZ (toute la ville) ; −24 % en outer London. Critère = normes du véhicule, pas le revenu. Le débat social (aides, conversion) reste ouvert — le slogan « interdit aux pauvres » non.",
+      url: "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report",
+      publisher: "Greater London Authority",
+      date: "Mars 2025 (1re année ULEZ étendue)",
+    },
+    {
+      pays: "Europe",
+      vision: "Les LEZ réduisent le PM2.5 en moyenne — effets hétérogènes",
+      fait: "Étude Banque d'Espagne / panel européen : adoption LEZ ≈ −4 % d'exposition PM2.5 dans la zone, avec spillovers aux abords. Effets plus nets dans les grandes villes denses. Ce n'est pas Paris — c'est un repère pour le débat « pollution vs accessibilité ».",
+      url: "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosTrabajo/26/Files/dt2621e.pdf",
+      publisher: "Banco de España, DT 2621",
+      date: "2007–2022 (panel)",
+    },
+  ],
+  "voitures-thermiques-2035": [
+    {
+      pays: "Union européenne",
+      vision: "L'objectif 2035 vise le neuf, pas le parc existant",
+      fait: "Règlement (UE) 2023/851 : −100 % d'émissions CO₂ pour les voitures neuves à partir de 2035. Les États membres appliquent ce cadre. Ce n'est pas une interdiction de rouler un thermique déjà immatriculé.",
+      url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R0851",
+      publisher: "Journal officiel de l'UE",
+      date: "2023",
+    },
+    {
+      pays: "Norvège",
+      vision: "Un pays peut aller plus vite sans « tout interdit demain »",
+      fait: "La Norvège vise une fin de vente de voitures particulières neuves essence/diesel autour de 2025 via fiscalité et marché — pas via le même règlement UE. S'en rapprocher, ce n'est pas copier le pétrole norvégien ni le calendrier français.",
+      url: "https://www.iea.org/countries/norway",
+      publisher: "AIE / politiques nationales",
+      date: "Cadre national norvégien",
+    },
+  ],
+  "mourir-avant-retraite": [
+    {
+      pays: "OCDE",
+      vision: "On sort du marché du travail, puis on vit encore",
+      fait: "Pensions at a Glance 2025 : âge effectif de sortie du marché du travail ~64,7 ans (H) / 63,6 (F) en moyenne OCDE (2024). Espérance de vie restante à 65 ans : ~18,5 ans (H) / 21,6 (F) en moyenne. France : sortie plus tôt, mais EV à 65 parmi les plus hautes (~20 ans H / >23 ans F).",
+      url: "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/life-expectancy_02c88784.html",
+      publisher: "OCDE, Pensions at a Glance 2025",
+      date: "2024 / publié 2025",
+    },
+    {
+      pays: "OCDE",
+      vision: "« Tous morts avant » nie la moyenne internationale",
+      fait: "Même livraison : la sortie effective a monté depuis les années 2000 (+2,7 ans H / +3,9 ans F en moyenne OCDE). Le vrai débat porte sur les inégalités d'espérance de vie en bonne santé — pas sur l'universel « on meurt avant ».",
+      url: "https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en/full-report/effective-age-of-labour-market-exit_fd1212b7.html",
+      publisher: "OCDE",
+      date: "2024",
+    },
+  ],
+  "ame-coute-fortune": [
+    {
+      pays: "Union européenne",
+      vision: "L'accès aux soins des personnes sans couverture n'est pas unique à la France",
+      fait: "Plusieurs États membres ont des dispositifs d'accès aux soins urgents / essentiels pour personnes sans titre ou sans couverture complète (noms et périmètres différents). Le coût AME français (~1,5 Md€) se discute en partage du PIB et du budget santé — pas comme une singularité magique « aimant ».",
+      url: "https://health.ec.europa.eu/index_en",
+      publisher: "Commission européenne, santé",
+      date: "Cadre UE (comparaison de dispositifs)",
+    },
+    {
+      pays: "Royaume-Uni",
+      vision: "Un NHS « universel » n'efface pas les débats de coût",
+      fait: "Le NHS anglais finance des soins hors contribution à la cotisation française. Les débats sur « health tourism » y existent aussi — avec des règles de facturation pour non-résidents. S'en rapprocher ≠ copier le NHS ni prouver l'effet aimant AME.",
+      url: "https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide",
+      publisher: "GOV.UK, NHS entitlements",
+      date: "Guide migrant health",
+    },
+  ],
+  "5g-cancer": [
+    {
+      pays: "International (ICNIRP)",
+      vision: "Sous les limites, pas d'effet cancérogène substantié",
+      fait: "ICNIRP (guidelines RF 2020) : le seul effet substantié des RF pertinent pour la santé est l'échauffement. Sous le seuil thermique, pas d'effet adverse substantié — y compris pour les fréquences 5G. Ce n'est pas « la 5G est magiquement sûre partout » : c'est « respectez les limites ».",
+      url: "https://www.icnirp.org/en/applications/5g",
+      publisher: "ICNIRP",
+      date: "Guidelines 2020 / page 5G",
+    },
+    {
+      pays: "OMS",
+      vision: "Aucun effet sanitaire causal lié aux technologies sans fil à ce jour",
+      fait: "OMS Q&A 5G : après beaucoup de recherches sur le spectre radio, aucun effet sanitaire adverse n'a été causalement lié à l'exposition aux technologies sans fil, pourvu que l'exposition reste sous les guidelines internationales (ICNIRP / IEEE).",
+      url: "https://www.who.int/news-room/questions-and-answers/item/radiation-5g-mobile-networks-and-health",
+      publisher: "OMS",
+      date: "Q&A 5G",
+    },
+  ],
+  "vaccins-covid-tues": [
+    {
+      pays: "OMS (GACVS)",
+      vision: "Bénéfices > risques — myocardite rare surveillée",
+      fait: "Comité OMS GACVS : bénéfices de la vaccination COVID l'emportent sur les risques dans les groupes examinés. Effets graves connus rares (dont myocardite post-ARNm, surtout après 2e dose chez jeunes hommes). Une mort après injection n'égale pas une mort causée par le vaccin sans investigation.",
+      url: "https://www.who.int/groups/global-advisory-committee-on-vaccine-safety/topics/covid-19-vaccines/safety",
+      publisher: "OMS, GACVS",
+      date: "Suivi sécurité COVID",
+    },
+    {
+      pays: "OMS",
+      vision: "Les décès post-vaccination se comparent au bruit de fond",
+      fait: "L'OMS rappelle que vacciner en priorité les âgés / comorbidités implique des décès temporels attendus (mortalité de fond). Les taux cause-spécifiques post-vaccination doivent être confrontés à ces fonds — pas alignés en « le vaccin a tué » sur un compteur brut.",
+      url: "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-(covid-19)-vaccines",
+      publisher: "OMS",
+      date: "Q&A vaccins COVID",
+    },
+  ],
+  "rechauffement-cycle-naturel": [
+    {
+      pays: "IPCC (mondial)",
+      vision: "L'humain explique le réchauffement observé — pas le cycle seul",
+      fait: "AR6 WGI : forçage naturel (soleil, volcans) sur 2010–2019 vs 1850–1900 : −0,1 à +0,1 °C. Réchauffement attribuable à l'humain : 0,8–1,3 °C (meilleure estim. 1,07 °C). Les modèles « naturel seul » ne reproduisent pas la courbe observée.",
+      url: "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-3/",
+      publisher: "GIEC / IPCC AR6 WGI ch. 3",
+      date: "2021",
+    },
+    {
+      pays: "IPCC",
+      vision: "Les cycles naturels existent — ils ne portent pas la tendance actuelle",
+      fait: "FAQ AR6 : variations solaires et éruptions existent sur décennies–siècles. Elles n'expliquent pas le rythme du réchauffement récent. Sujet universel : ce n'est pas un « modèle français » à importer.",
+      url: "https://www.ipcc.ch/report/ar6/wg1/downloads/faqs/IPCC_AR6_WGI_FAQ_Chapter_03.pdf",
+      publisher: "IPCC FAQ ch. 3",
+      date: "2021",
+    },
+  ],
+  "froid-tue-plus-que-canicule": [
+    {
+      pays: "Europe",
+      vision: "Oui, le froid tue encore plus que la chaleur — aujourd'hui",
+      fait: "Lancet Public Health (1368 régions UE, 1991–2020) : ~363 809 décès/an liés au froid vs ~43 729 à la chaleur (ratio ~8,3:1). Le slogan a donc un ancrage épidémiologique — ce n'est pas « donc le réchauffement n'existe pas ».",
+      url: "https://www.thelancet.com/journals/lanpub/article/piis2468-2667(24)00179-8/fulltext",
+      publisher: "The Lancet Public Health",
+      date: "1991–2020 / publié 2024",
+    },
+    {
+      pays: "Europe",
+      vision: "Le ratio froid/chaleur n'est pas figé sous réchauffement",
+      fait: "Même étude : sous ~+3 °C, le ratio froid/chaleur baisserait nettement (vers ~2,6:1 d'ici 2100 dans leur scénario), avec hausse nette des décès liés à la chaleur au Sud. Fait passé ≠ trajectoire future.",
+      url: "https://www.thelancet.com/journals/lanpub/article/piis2468-2667(24)00179-8/fulltext",
+      publisher: "The Lancet Public Health",
+      date: "Projections",
+    },
+  ],
+  "ogm-poison-artificiel": [
+    {
+      pays: "Union européenne",
+      vision: "L'évaluation est cas par cas, pas « poison » par essence",
+      fait: "EFSA : dossiers OGM évalués pour toxicité, allergénicité, environnement avant autorisation. Aucune règle UE ne pose « OGM = poison ». C'est un fait réglementaire européen, pas un modèle norvégien à coller.",
+      url: "https://www.efsa.europa.eu/fr/topics/genetically-modified-organisms",
+      publisher: "EFSA",
+      date: "Cadre thématique",
+    },
+    {
+      pays: "États-Unis / Philippines",
+      vision: "Des usages sanitaires documentés existent hors France",
+      fait: "FDA : Elelyso (enzyme) produit en cellules de carotte GM (2012). IRRI : riz doré (bêta-carotène) face à la carence en vitamine A. Preuves de mécanismes / usages — pas un blanc-seing à toute la technique.",
+      url: "https://www.irri.org/golden-rice",
+      publisher: "IRRI / FDA (Elelyso)",
+      date: "Dossiers",
+    },
+  ],
+  "arn-modifie-adn": [
+    {
+      pays: "OMS / littérature",
+      vision: "ARNm vaccinal ≠ intégration dans l'ADN nucléaire",
+      fait: "Les vaccins ARNm COVID délivrent un ARN messager cytoplasmique pour produire une protéine antigène ; ils ne sont pas conçus pour entrer dans le noyau ni s'intégrer à l'ADN. Les autorités (OMS, EMA, FDA) le rappellent dans leurs fiches sécurité. Confusion outil / slogan.",
+      url: "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-(covid-19)-vaccines",
+      publisher: "OMS",
+      date: "Q&A vaccins",
+    },
+  ],
+  "caf-42-etrangers": [
+    {
+      pays: "OCDE",
+      vision: "Les parts d'allocataires étrangers varient — jamais 42 % « magiques »",
+      fait: "Les données OCDE / Eurostat sur protection sociale et naissance / nationalité montrent des parts très variables selon le dispositif (enfants, logement, chômage). Aucune série internationale standard ne pose « 42 % des allocataires CAF » : ce chiffre reste une confusion française foyers/individus.",
+      url: "https://www.oecd.org/en/topics/social-protection.html",
+      publisher: "OCDE, protection sociale",
+      date: "Cadre comparatif",
+    },
+  ],
+  "macron-1800-africains": [
+    {
+      pays: "OCDE",
+      vision: "Aucun pays de l'OCDE ne verse 1 800 €/mois « à l'installation » comme salaire",
+      fait: "Les montants d'aide à l'arrivée (asile, intégration) existent sous des formes très différentes (logement, allocation courte). Aucune table OCDE ne décrit un « chèque 1 800 €/mois aux Africains qui s'installent » comme politique française standard. Le slogan reste non établi.",
+      url: "https://www.oecd.org/en/topics/migration.html",
+      publisher: "OCDE, migrations",
+      date: "Cadre",
+    },
+  ],
+  "dechets-nucleaires": [
+    {
+      pays: "AIEA / Finlande",
+      vision: "Le stockage géologique est une solution technique déjà engagée ailleurs",
+      fait: "La Finlande construit Onkalo (stockage géologique profond). L'AIEA cadre les principes de gestion des déchets. Ce n'est pas « zéro déchet » — c'est un modèle de confinement à long terme dont la France discute l'équivalent (Cigéo), pas un copié-collé du sous-sol finlandais.",
+      url: "https://www.iaea.org/topics/radioactive-waste-and-spent-fuel-management",
+      publisher: "AIEA",
+      date: "Cadre déchets / spent fuel",
+    },
+  ],
+
+  "nucleaire-recyclage-mensonge": [
+    {
+      pays: "États-Unis / cycle ouvert",
+      vision: "Beaucoup de pays ne retraitent pas",
+      fait: "Les États-Unis stockent en général le combustible usé sans retraitement civil à grande échelle (cycle ouvert). Le débat « 96 % recyclable » est surtout franco-français (La Hague). Ailleurs, l'absence de recyclage n'est pas un « mensonge » — c'est un autre choix de cycle.",
+      url: "https://www.iaea.org/topics/radioactive-waste-and-spent-fuel-management",
+      publisher: "AIEA",
+      date: "Cadre spent fuel",
+    },
+    {
+      pays: "Royaume-Uni",
+      vision: "Sellafield : retraitement arrêté",
+      fait: "Le Royaume-Uni a longtemps retraité à Sellafield puis a tourné la page du retraitement civil. Même famille technique que La Hague, autre trajectoire politique — utile pour voir que « recyclage » n'est ni universel ni magique.",
+      url: "https://www.gov.uk/government/organisations/nuclear-decommissioning-authority",
+      publisher: "NDA / gov.uk",
+      date: "Cadre démantèlement / cycle",
+    },
+  ],
+  "pesticides-font-disparaitre-abeilles": [
+    {
+      pays: "EFSA / UE",
+      vision: "Certains néonicotinoïdes ont été restreints pour les abeilles",
+      fait: "L'UE a restreint plusieurs néonicotinoïdes après avis EFSA sur les risques pour les pollinisateurs. « Les pesticides » au pluriel absolu dépasse ce périmètre : d'autres pressions (varroa, habitat, climat) comptent aussi dans la littérature.",
+      url: "https://www.efsa.europa.eu/fr/topics/bee-health",
+      publisher: "EFSA, bee health",
+      date: "Cadre UE",
+    },
+  ],
+};

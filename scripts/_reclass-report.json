@@ -1,0 +1,233 @@
+[
+  {
+    "slug": "europe-nous-vole",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-caricatures.ts"
+  },
+  {
+    "slug": "fonctionnaires-coutent-plus-que-pib",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-caricatures.ts"
+  },
+  {
+    "slug": "sans-nucleaire-noir",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-caricatures.ts"
+  },
+  {
+    "slug": "france-toujours-terre-immigration",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "sans-immigration-plus-de-medecins",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "genre-construction-sociale",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "impots-riches-rapportent",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "enfants-immigres-reussissent",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "immigration-enrichit-forcement",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "nucleaire-dangereux-depasse",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-lacunes.ts"
+  },
+  {
+    "slug": "construire-fait-baisser-loyers",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-nouveaux.ts"
+  },
+  {
+    "slug": "pib-reponse-a-tout",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-nouveaux.ts"
+  },
+  {
+    "slug": "securite-mieux-ou-pire-30-ans",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-nouveaux.ts"
+  },
+  {
+    "slug": "medecins-numerus-uniquement",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-nouveaux.ts"
+  },
+  {
+    "slug": "france-en-faillite",
+    "old": "trop-categorique",
+    "neu": "tres-exagere",
+    "status": "updated",
+    "file": "poncifs-nouveaux.ts"
+  },
+  {
+    "slug": "retraites-ponzi-legale",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-shorts-eco.ts"
+  },
+  {
+    "slug": "histoire-uniquement-vainqueurs",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-shorts-salve2.ts"
+  },
+  {
+    "slug": "deepfake-plus-aucune-verite",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-shorts-salve2.ts"
+  },
+  {
+    "slug": "recycler-plastique-regle-tout",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-shorts-salve2.ts"
+  },
+  {
+    "slug": "loyers-que-airbnb",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-shorts-salve2.ts"
+  },
+  {
+    "slug": "ecrans-detruisent-cerveau",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "pesticides-font-disparaitre-abeilles",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "meritocratie-meme-depart",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "capitalisation-capital-culturel",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "cannabis-supprime-trafic",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "plafonnement-loyers",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "trente-cinq-heures-emploi",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "depense-revient-forcement",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "baisser-impots-riches",
+    "old": "trop-categorique",
+    "neu": "partiellement-faux",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "niveau-scolaire-seffondre",
+    "old": "trop-categorique",
+    "neu": "tres-exagere",
+    "status": "updated",
+    "file": "poncifs-suite.ts"
+  },
+  {
+    "slug": "zfe-interdit-pauvres",
+    "old": "trop-categorique",
+    "neu": "partiellement-vrai",
+    "status": "updated",
+    "file": "poncifs-viraux.ts"
+  },
+  {
+    "slug": "ame-coute-fortune",
+    "old": "trop-categorique",
+    "neu": "tres-exagere",
+    "status": "updated",
+    "file": "poncifs-viraux.ts"
+  },
+  {
+    "slug": "tchernobyl-nucleaire-tue-enormement",
+    "old": "trop-categorique",
+    "neu": "tres-exagere",
+    "status": "updated",
+    "file": "poncifs-viraux.ts"
+  }
+]

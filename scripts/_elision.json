@@ -1,0 +1,1616 @@
+[
+  {
+    "file": "poncifs-caricatures.ts",
+    "line": 93,
+    "match": "me a",
+    "snippet": "{ value: \"2 553 Md€\", label: \"VA manufacturière UE-27\", detail: \"Même année, prix courants.\" },"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 149,
+    "match": "le e",
+    "snippet": "\"L'article 225-1 peut qualifier une distinction. Il ne dit pas que chaque contrôle en est une, ni que l'État en a fait une politique.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 155,
+    "match": "le i",
+    "snippet": "\"Un contrôle illégal et une politique d'État ne sont pas le même objet.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 155,
+    "match": "me o",
+    "snippet": "\"Un contrôle illégal et une politique d'État ne sont pas le même objet.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 166,
+    "match": "te à",
+    "snippet": "label: \"La lecture qui s'arrête à l'écart\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 196,
+    "match": "me i",
+    "snippet": "\"La même institution est dite trop douce, ou trop dure envers les pauvres. Les deux phrases jugent. Elles ne mesurent pas.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 279,
+    "match": "le a",
+    "snippet": "\"Elle juge que l'arme crée la violence, et que le contrôle au faciès devrait être une infraction nommée. L'article 12 ne dit ni l'un ni l'autre.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 380,
+    "match": "me é",
+    "snippet": "international: [\"DREES, médecins en activité en France. Le diplôme étranger n'est pas la définition de l'immigré, ni celle de l'ouvrier.\"],"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 382,
+    "match": "me é",
+    "snippet": "\"Partiellement vrai (trop absolu). « Plus de médecins » dépasse le fichier. DREES, 1er janvier 2025 : 237 200 médecins en activité. Le diplôme étranger y est repris à 11 %, ou 10,8 %. Ce n'est pas une"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 386,
+    "match": "me é",
+    "snippet": "\"Les reprises de son fichier placent la part à diplôme étranger à 11 % à cette date, ou à 10,8 % dans un calcul de la Mutualité sur le même fichier. Cette fiche ne moyenne pas les deux.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 391,
+    "match": "me é",
+    "snippet": "{ value: \"11 %\", label: \"Diplôme étranger, une reprise\", detail: \"Attribuée au fichier DREES au 1er janvier 2025. Pas une naissance à l'étranger.\" },"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 399,
+    "match": "me é",
+    "snippet": "\"Le diplôme étranger n'est pas l'immigration. Des Français étudient hors de France. Les infirmiers et les ouvriers ont d'autres fichiers, non ouverts ici. Étendre la phrase à « plus de soignants ni d'"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 413,
+    "match": "me é",
+    "snippet": "\"Elle ne transforme pas le diplôme étranger en une définition de l'immigré.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 441,
+    "match": "me é",
+    "snippet": "\"« Sans immigration, plus de médecins, de soignants ni d'ouvriers » est partiellement vrai (trop absolu). La DREES compte 237 200 médecins au 1er janvier 2025. Diplôme étranger : 11 % dans les reprise"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 793,
+    "match": "ne e",
+    "snippet": "\"Des décisions visent des séquences d'une chaîne. Elles constatent des manquements. Elles ne disent pas que cette chaîne est tous les médias, ni que le mot propagande est leur qualification.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 806,
+    "match": "me a",
+    "snippet": "\"Elle retient que des chaînes et des radios sont rattachées à un même actionnaire, et elle étend ce rattachement à l'ensemble. L'extension n'est pas dans la liste de l'Arcom.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 847,
+    "match": "me e",
+    "snippet": "{ value: \"France 2 et 5\", label: \"Même exercice\", detail: \"Citée avec Sud Radio. Le rapport demande des ajustements.\" },"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 935,
+    "match": "te a",
+    "snippet": "\"Elle s'arrête aux temps de parole et à la liste des éditeurs. Pour elle, la mission prêtée aux médias n'est pas publiée.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1224,
+    "match": "te i",
+    "snippet": "\"« Généralisée » serait une part. La citer sans l'enquête inventerait le chiffre. Cette fiche ne le fait pas.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1231,
+    "match": "me o",
+    "snippet": "\"Les faits enregistrés et les faits déclarés ne sont pas le même objet.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1272,
+    "match": "me o",
+    "snippet": "\"Des fiches séparées tiennent des écarts de salaire. D'autres objets, le diplôme ou l'espérance de vie, ne sont pas ouverts ici et ne se déduisent pas du salaire.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1466,
+    "match": "me a",
+    "snippet": "\"Une partie est bien détenue en France. « À nous-mêmes » pour l'ensemble contredit les 55,1 %. Dire que la dette n'est pas un problème ajoute un jugement que la répartition ne tranche pas.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1516,
+    "match": "me o",
+    "snippet": "\"Le même organisme compte 92,6 milliards d'euros d'impôt net sur le revenu en 2025, après 91,7 milliards au titre des revenus 2024. Donnée encore provisoire, troisième émission.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1516,
+    "match": "me é",
+    "snippet": "\"Le même organisme compte 92,6 milliards d'euros d'impôt net sur le revenu en 2025, après 91,7 milliards au titre des revenus 2024. Donnée encore provisoire, troisième émission.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1528,
+    "match": "te à",
+    "snippet": "\"L'IFI de 2025 est un impôt sur le patrimoine immobilier net au-dessus d'un seuil. Son produit est de 2,3 milliards. L'impôt sur le revenu est un autre impôt, sur les revenus, à 92,6 milliards dans la"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 1566,
+    "match": "me é",
+    "snippet": "date: \"2025, troisième émission, provisoire\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 2128,
+    "match": "te à",
+    "snippet": "\"Elle s'arrête à la fonction et à la participation à l'Union, telles qu'écrites. Pour elle, les étiquettes ne sont pas le texte.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 2169,
+    "match": "le e",
+    "snippet": "\"L'article 58 organise un contrôle et une proclamation. Il ne dit pas que le scrutin est truqué. Il ne donne pas non plus le nombre de fraudes constatées.\","
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "line": 2189,
+    "match": "le e",
+    "snippet": "\"Elle retient qu'un contrôle est prévu et que les résultats sont proclamés. Pour elle, la phrase d'un trucage général n'est pas le texte.\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 234,
+    "match": "me e",
+    "snippet": "{ value: \"58 %\", label: \"Prière hebdomadaire\", detail: \"Au moins une fois par semaine. 21 % ne prient jamais. Même enquête, personnes se déclarant musulmanes.\" },"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 263,
+    "match": "ne e",
+    "snippet": "\"Prière, jeûne et mosquée ne sont pas les versets pénaux. Ne pas appliquer un geste de prière n'est pas une mesure du respect de la République.\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 316,
+    "match": "te o",
+    "snippet": "\"« Vrai musulman » et « moderniser » notent des personnes. Aucune enquête ouverte n'a cette case.\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 353,
+    "match": "te o",
+    "snippet": "\"Aucune enquête ouverte ne dit que les musulmans reconnaissent trois programmes. Un logiciel compte ici seulement par la page du verset ou du hadith qu'on a ouverte.\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 458,
+    "match": "me é",
+    "snippet": "\"L'article 225-1 définit une discrimination par une liste. L'appartenance ou la non-appartenance, vraie ou supposée, à une ethnie, une nation, une prétendue race ou une religion y figure dans la même "
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 502,
+    "match": "me é",
+    "snippet": "note: \"Ethnie, nation, prétendue race ou religion, dans la même énumération. Appartenance ou non-appartenance.\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 611,
+    "match": "te a",
+    "snippet": "label: \"La lecture qui s'arrête au numéro\","
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "line": 649,
+    "match": "me i",
+    "snippet": "{ value: \"Deux objets\", label: \"Ce que la phrase fond\", detail: \"École et rue, foulard et visage, ne sont pas la même interdiction.\" },"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 531,
+    "match": "te e",
+    "snippet": "\"La DREES décrit une baisse régulière des lits d'hospitalisation complète et une hausse des alternatives ambulatoires.\","
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 812,
+    "match": "le é",
+    "snippet": "\"Cette fiche n'ouvre pas un modèle économétrique particulier. Elle refuse le slogan.\","
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 854,
+    "match": "le u",
+    "snippet": "\"Le contreFactuel « sans euro » n'est pas un tableau Eurostat. Les pays hors zone euro ne sont pas un groupe de contrôle unique.\","
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 879,
+    "match": "de o",
+    "snippet": "\"Comparer la Suède ou le Danemark à la France mélange d'autres institutions.\","
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 932,
+    "match": "te E",
+    "snippet": "detail: \"Insee, enquête Emploi du temps 2010. Périmètre restreint : 42 Md h ; extensif : 77 Md h.\","
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "line": 969,
+    "match": "te E",
+    "snippet": "\"Les heures datent de l'enquête Emploi du temps 2010. Une enquête plus récente changerait les totaux ; la frontière de production, elle, reste hors PIB standard.\","
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 23,
+    "match": "me e",
+    "snippet": "\"Le mandat de l'Eurosystème est la stabilité des prix, définie autour de 2 % à moyen terme — pas d'appauvrir les ménages.\","
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 43,
+    "match": "me e",
+    "snippet": "\"Le mandat de l'Eurosystème est la stabilité des prix (~2 %). Une banque centrale qui laisse l'inflation s'emballer échoue à ce mandat ; une qui vise ~2 % ne « vole » pas par définition.\","
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 96,
+    "match": "le à",
+    "snippet": "\"Le rendement réel = taux nominal − inflation (approximation). Même logique OCDE pour tout placement « sûr ». Le Livret A est un produit français réglementé — pas un modèle à importer.\","
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 424,
+    "match": "me é",
+    "snippet": "\"Employment Outlook / travaux 2023–2024 : peu de preuves d'un effet négatif net massif sur l'emploi à ce stade. Des gains d'emploi relatifs ont même été observés côté plus exposés / plus éduqués sur c"
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 482,
+    "match": "me o",
+    "snippet": "\"Les systèmes par répartition existent dans de nombreux pays OCDE. Un Ponzi promet un rendement artificiel hors de tout pilotage paramétrique ; la répartition ajuste cotisations, âge, pensions. Ce n'e"
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 488,
+    "match": "me a",
+    "snippet": "\"En répartition, les cotisations des actifs paient les pensions des retraités la même année. C'est explicite, pas une arnaque cachée.\","
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 502,
+    "match": "me e",
+    "snippet": "\"Le Conseil d'orientation des retraites décrit un système essentiellement par répartition et solidarité intergénérationnelle. Les paramètres (durée, âge, taux de cotisation, indexation) sont des levie"
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "line": 580,
+    "match": "me e",
+    "snippet": "\"FAQ BCE : l'euro numérique coexisterait avec les espèces, sans s'y substituer. Les espèces continueraient d'avoir cours légal. Un nouveau design de billets est même en préparation.\","
+  },
+  {
+    "file": "poncifs-shorts-epenser.ts",
+    "line": 69,
+    "match": "se o",
+    "snippet": "note: \"Synthèse officielle de l'essai.\","
+  },
+  {
+    "file": "poncifs-shorts-epenser.ts",
+    "line": 101,
+    "match": "me i",
+    "snippet": "{ value: \"0\", label: \"Unité SI\", detail: \"Pas dans le Système international d'unités.\" },"
+  },
+  {
+    "file": "poncifs-shorts-epenser.ts",
+    "line": 109,
+    "match": "me a",
+    "snippet": "\"AFIS (Jacques Bolard) : le bovis est présenté comme « taux vibratoire » ou « énergie cosmo-tellurique » — notion mal définie, qui varie selon les auteurs. On a même assimilé le bovis à l'ångström pui"
+  },
+  {
+    "file": "poncifs-shorts-epenser.ts",
+    "line": 258,
+    "match": "de u",
+    "snippet": "{ label: \"Poncif\", paragraphs: [\"Antibiotique = remède universel de l'hiver.\"] },"
+  },
+  {
+    "file": "poncifs-shorts-pol.ts",
+    "line": 75,
+    "match": "le y",
+    "snippet": "\"La part du dollar dans les réserves a reculé sur 20 ans — vers d'autres devises, pas seulement le yuan.\","
+  },
+  {
+    "file": "poncifs-shorts-pol.ts",
+    "line": 132,
+    "match": "te a",
+    "snippet": "\"Le slogan ferme l'enquête avant d'ouvrir les faits.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 24,
+    "match": "se e",
+    "snippet": "\"Les statistiques de mobilité montrent que l'origine sociale pèse encore lourd.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 275,
+    "match": "me a",
+    "snippet": "\"En fin de 3e, neuf enfants de cadres sur dix poursuivent en voie GT contre environ un enfant d'ouvrier sur deux — même avec des acquis qui jouent, le social reste.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 525,
+    "match": "se e",
+    "snippet": "\"Des benchmarks montrent des scores élevés sur des examens standardisés. Ce n'est pas équivalent à la production d'une thèse encadrée, reproductible et soutenue.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 798,
+    "match": "me à",
+    "snippet": "\"OMS : l'alcool comporte des risques même à faible dose ; la plupart des dommages viennent des consommations élevées. Plus de « safe level » marketing type French paradox simplifié.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 816,
+    "match": "me à",
+    "snippet": "\"L'alcool est toxique et peut créer une dépendance. Même à faible niveau, des risques existent ; la majorité des dommages viennent des fortes consommations.\","
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "line": 832,
+    "match": "me à",
+    "snippet": "note: \"Risques même à faible dose ; 2,6 M morts 2019.\","
+  },
+  {
+    "file": "poncifs-shorts-sante.ts",
+    "line": 199,
+    "match": "de u",
+    "snippet": "\"Non établi. « Le remède qui existe déjà » n'a pas de référence primaire. Anses : aucun aliment/nutriment n'est anticancer à lui seul. Des cancers se guérissent ou se chronisent — ce n'est pas la preu"
+  },
+  {
+    "file": "poncifs-shorts-sante.ts",
+    "line": 203,
+    "match": "de u",
+    "snippet": "\"Un remède unique universel « déjà là » mais caché : affirmation sans document.\","
+  },
+  {
+    "file": "poncifs-shorts-sante.ts",
+    "line": 215,
+    "match": "de u",
+    "snippet": "\"Les registres et essais cliniques publient des survies et des réponses thérapeutiques. Un complot mondial de dissimulation d'un remède unique n'y figure pas.\","
+  },
+  {
+    "file": "poncifs-shorts-scilabus.ts",
+    "line": 114,
+    "match": "me a",
+    "snippet": "heading: \"Ce qui peut quand même aider\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 131,
+    "match": "me o",
+    "snippet": "\"0,001 et 0,01 mSv par an ne sont pas des doses mesurées sur un site ouvert. Deux dossiers ne donnent pas le même ordre de grandeur. Un modèle peut être révisé.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 195,
+    "match": "ne e",
+    "snippet": "\"Dans un réacteur à eau, la réaction en chaîne est entretenue, ralentie et pilotée. Le combustible n'a pas la composition d'une charge militaire. L'uranium naturel contient environ 0,7 % d'uranium 235"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 196,
+    "match": "ne o",
+    "snippet": "\"Le cœur ne peut pas se reconfigurer en une telle charge. Les accidents étudiés par l'autorité de sûreté sont la perte de refroidissement, la fusion du combustible, l'explosion d'hydrogène ou de vapeu"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 313,
+    "match": "me a",
+    "snippet": "\"Le point mesuré est ailleurs. Fermer le nucléaire a retiré une production bas-carbone alors que le charbon et le gaz étaient encore dans le mix. Le gestionnaire de réseau français note aussi que l'Al"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 320,
+    "match": "me e",
+    "snippet": "\"Prolonger des réacteurs déjà bas-carbone évite de remplacer leurs kilowattheures par du charbon, du gaz ou des imports plus carbonés. C'est le sens de l'enseignement de RTE pour 2030, dans Futurs éne"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 338,
+    "match": "me a",
+    "snippet": "\"Ne pas lire 19,6 g français et une intensité allemande ancienne dans la même phrase. Cette fiche ne publie pas un nombre de grammes allemands qu'elle n'a pas repris d'une série primaire de la même an"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 581,
+    "match": "me a",
+    "snippet": "date: \"Barème au 1er avril 2026\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 695,
+    "match": "me a",
+    "snippet": "{ value: \"+50 %\", label: \"Heures suivantes\", detail: \"Même article, toujours à défaut d'accord.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 736,
+    "match": "me e",
+    "snippet": "\"En ligne directe, chaque enfant bénéficie d'un abattement de 100 000 € sur la part reçue de chaque parent. En dessous, il n'y a pas de droits. Au-dessus, le barème est progressif. Le taux le plus hau"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 761,
+    "match": "me e",
+    "snippet": "title: \"Droits de succession, barème et abattements\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 764,
+    "match": "me e",
+    "snippet": "date: \"Barème en vigueur\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 780,
+    "match": "te a",
+    "snippet": "title: \"L'université française coûte aussi cher qu'aux États-Unis\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 798,
+    "match": "me a",
+    "snippet": "{ value: \"255 €\", label: \"Master\", detail: \"Même année, taux plein national.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 799,
+    "match": "me a",
+    "snippet": "{ value: \"398 €\", label: \"Doctorat\", detail: \"Même année. Les écoles d'ingénieurs publiques peuvent être à 630 € ou à 2 620 €.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 832,
+    "match": "te a",
+    "snippet": "\"« L'université française coûte aussi cher qu'aux États-Unis » est faux pour les droits des universités publiques. Année 2026-2027 : 178 € en licence, 255 € en master, 398 € en doctorat. Le logement e"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1132,
+    "match": "me é",
+    "snippet": "note: \"70 : ordre de grandeur de l'estimation Lynn, qui disait inférieur à 70. 82 : revue Wicherts, Dolan, van der Maas, 2010, hors Raven. 100 : norme des tests, pas une moyenne mesurée dans la même é"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1285,
+    "match": "te a",
+    "snippet": "\"Elle s'arrête au mouvement fondé en 1919 et au régime italien de 1922 à 1943. Pour elle, coller le mot à un groupe d'aujourd'hui dépasse ce que les dictionnaires constatent. Le sens élargi existe. Il"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1303,
+    "match": "me é",
+    "snippet": "\"L'article de l'Académie, neuvième édition, sépare l'histoire et la politique. Au sens historique, fascisme nomme un mouvement, une doctrine et un régime datés, en Italie. Au sens politique, le mot su"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1303,
+    "match": "le o",
+    "snippet": "\"L'article de l'Académie, neuvième édition, sépare l'histoire et la politique. Au sens historique, fascisme nomme un mouvement, une doctrine et un régime datés, en Italie. Au sens politique, le mot su"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1392,
+    "match": "me a",
+    "snippet": "\"Le 27 juin 1981, le Comité central du Parti communiste chinois adopte une résolution sur son histoire depuis 1949. Elle dit que le Grand Bond en avant et le mouvement des communes populaires ont été "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1491,
+    "match": "me a",
+    "snippet": "\"Le même article ne dit pas qu'un État membre n'a pas le droit de cesser de payer. Cesser de payer est un défaut. Au 30 juin 2026, la Banque de France mesure que les non-résidents détiennent 58,4 % de"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1499,
+    "match": "me o",
+    "snippet": "\"2 921 milliards d'euros sont la dette négociable de l'État au 31 octobre 2026. 2 851 milliards, dans la statistique de la Banque de France, sont l'encours brut des titres de dette de l'État au 30 jui"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1572,
+    "match": "le e",
+    "snippet": "\"En 1992, l'American Economic Review publie un sondage d'économistes. La phrase « un plafond de loyers réduit la quantité et la qualité des logements disponibles » recueille le plus fort accord des qu"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1584,
+    "match": "me a",
+    "snippet": "\"Richard Arnott, dans le Journal of Economic Perspectives de 1995, rapporte le sondage d'Alston, Kearl et Vaughan publié par l'American Economic Review en 1992. Sur « un plafond de loyers réduit la qu"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1586,
+    "match": "le à",
+    "snippet": "\"Rebecca Diamond, Tim McQuade et Franklin Qian, dans l'American Economic Review de 2019, suivent l'extension du contrôle à San Francisco en 1994. Les locataires couverts sont moins mobiles, d'environ "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1680,
+    "match": "te a",
+    "snippet": "\"Des violences ont lieu. Au printemps 2023, une commission d'enquête a recensé 73 manifestations émaillées de violences, et le ministère de l'Intérieur a communiqué des blessés et des dégradations. Ce"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1698,
+    "match": "te a",
+    "snippet": "\"Vie publique, à propos du printemps 2023, rapporte les données du ministère de l'Intérieur pour le 19 janvier au 3 mai : 438 atteintes aux biens, dont 179 dégradations de permanences parlementaires, "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1763,
+    "match": "me é",
+    "snippet": "\"L'Insee Analyses n° 43 rappelle le poids de la TVA dans le revenu disponible : 12 % pour les 10 % les plus modestes, 5 % pour les 10 % les plus aisés, d'après Boutchenik, 2015. L'écart vient surtout "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1807,
+    "match": "te e",
+    "snippet": "\"Ce classement ne dit pas que chaque femme musulmane est obligée de le porter, ni que tout tissu sur une tête est un signe. L'obligation religieuse, son étendue et les désaccords entre croyants sont u"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1811,
+    "match": "me u",
+    "snippet": "{ value: \"27 sept. 2024\", label: \"Conseil d'État\", detail: \"Le voile ou le foulard islamique est cité parmi les signes dont le port manifeste par lui-même une appartenance religieuse.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 1835,
+    "match": "me u",
+    "snippet": "note: \"Le voile ou le foulard islamique est nommé parmi les signes dont le port manifeste par lui-même une appartenance religieuse.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2095,
+    "match": "me e",
+    "snippet": "\"Le courant que la même entrée appelle nouveau libéralisme, ou libéralisme de l'État social, conteste ce lien entre liberté et marché fondé sur la propriété. C'est largement ce que le débat américain "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2103,
+    "match": "me e",
+    "snippet": "\"L'entrée « Neoliberalism » de la même encyclopédie, révisée le 10 mars 2026, écrit d'abord que les spécialistes ne s'accordent pas tous sur le sens du mot. La définition qu'elle retient ensuite : des"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2320,
+    "match": "me e",
+    "snippet": "\"Le décret du 27 avril 1848, présenté par les Archives nationales et par l'Assemblée nationale, abolit l'esclavage dans les colonies et possessions françaises. L'article 1er le fait deux mois après la"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2382,
+    "match": "me e",
+    "snippet": "\"Dans son explainer mis à jour le 25 novembre 2022, la BCE écrit que les achats d'actifs servent le maintien de la stabilité des prix, avec un objectif d'inflation symétrique de 2 %. L'article 18.1 de"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2546,
+    "match": "te E",
+    "snippet": "\"Les descendants, dans l'enquête Emploi de la même publication, sont 31,6 % en Seine-Saint-Denis et 14,8 % à Paris, parmi les personnes en logement ordinaire. Les deux pourcentages ne s'additionnent p"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2556,
+    "match": "te E",
+    "snippet": "note: \"Insee, estimations de population, France hors Mayotte. Immigrés seulement. Les descendants viennent de l'enquête Emploi et ne sont pas sur ce graphique.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2569,
+    "match": "ne à",
+    "snippet": "\"Dans « Localisation des immigrés et des descendants d'immigrés », paru le 30 mars 2023, l'Insee donne la part d'immigrés par département en 2020-2021. La Seine-Saint-Denis est à 31,6 %, Paris à 20,1 "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2569,
+    "match": "ne à",
+    "snippet": "\"Dans « Localisation des immigrés et des descendants d'immigrés », paru le 30 mars 2023, l'Insee donne la part d'immigrés par département en 2020-2021. La Seine-Saint-Denis est à 31,6 %, Paris à 20,1 "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2570,
+    "match": "te E",
+    "snippet": "\"Le tableau des descendants, personnes nées en France avec au moins un parent immigré, vient de l'enquête Emploi, pas des estimations de population, et il est limité au logement ordinaire. Il donne au"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2587,
+    "match": "te E",
+    "snippet": "note: \"Immigrés : estimations de population. Descendants : enquête Emploi, logement ordinaire.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2591,
+    "match": "ne e",
+    "snippet": "\"« Il n'y a presque plus de Français de souche dans plusieurs grandes villes » est faux au regard des catégories que l'Insee publie. « De souche » n'en fait pas partie. En 2020-2021, les immigrés sont"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2631,
+    "match": "me i",
+    "snippet": "\"D'autres pages de Météo-France donnent d'autres fenêtres, par exemple une hausse depuis 1900 qui n'est pas le même indicateur que le +1,8 °C de 2025. Cette fiche ne les moyenne pas. Elle s'en tient a"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2758,
+    "match": "te à",
+    "snippet": "\"« Rétroactif » est l'autre élargissement. Préalable place le consentement avant l'acte. Révocable permet de le retirer, donc de ne plus couvrir la suite. Aucun des deux mots ne dit qu'un changement d"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2794,
+    "match": "te é",
+    "snippet": "\"Le graphique est français : enquête électorale de 2022. L'article sur le QI porte sur des familles des États-Unis. Il ne mesure pas un bulletin français.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2828,
+    "match": "te é",
+    "snippet": "\"L'enquête électorale de la vague 11, du 16 au 19 mai 2022, interroge 11 247 personnes. Parmi les électeurs de Jean-Luc Mélenchon, 39 % ont au moins un bac+3 et 16 % au moins un bac+5. Chez Valérie Pé"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2830,
+    "match": "me o",
+    "snippet": "\"Les enquêtes post-électorales réunies pour le graphique 14.9 de Thomas Piketty montrent que le lien a changé de sens. En 1956, les partis alors regroupés de ce côté obtiennent 57 % chez les électeurs"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2830,
+    "match": "me a",
+    "snippet": "\"Les enquêtes post-électorales réunies pour le graphique 14.9 de Thomas Piketty montrent que le lien a changé de sens. En 1956, les partis alors regroupés de ce côté obtiennent 57 % chez les électeurs"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2831,
+    "match": "me a",
+    "snippet": "\"Le chapitre qui titre ce retournement « du parti des travailleurs au parti des diplômés » précise l'objet. Dans les années 1950-1970, ce vote y est associé aux électeurs dont le diplôme, le revenu et"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2838,
+    "match": "te a",
+    "snippet": "\"Edwards, Giannelis, Willoughby et Lee, dans Intelligence en 2024, utilisent l'enquête américaine Sibling Interaction and Behavior Study : plus de 300 familles biologiques et adoptives. Les paires com"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2846,
+    "match": "me a",
+    "snippet": "\"L'écart de diplôme avec l'électorat de Marine Le Pen est dans le tableau de 2022. Cette fiche n'en fait pas un écart de quotient intellectuel, ni de culture. L'absence de diplôme n'y abaisse personne"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2847,
+    "match": "me e",
+    "snippet": "\"« On peut tout faire en autodidacte » va au-delà. Cette fiche n'ouvre pas les activités dont l'exercice demande un titre. Elle dit que les enquêtes citées ne transforment pas l'absence de diplôme en "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2851,
+    "match": "me a",
+    "snippet": "\"Le sondage de 2012 mélange toutes les filières dans 805 réponses. 70 % est une case dont l'effectif n'est pas donné. Médecine, prépas et écoles de commerce figurent aussi de l'autre côté du même arti"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2863,
+    "match": "me e",
+    "snippet": "title: \"Graphique 14.9. Le vote à gauche par diplôme en France, 1956-2012\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2923,
+    "match": "te à",
+    "snippet": "\"Elle prend un salaire, un débouché ou l'utilité qu'elle prête à l'ingénierie, et elle en fait une valeur réelle supérieure. Aucune série lue ne classe les disciplines ainsi. Un salaire ou un taux d'e"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 2956,
+    "match": "me o",
+    "snippet": "\"Ouvrir plus tard un salaire ou un taux d'emploi ne trancherait toujours pas « valeur réelle ». Ce serait un troisième objet.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3021,
+    "match": "que à",
+    "snippet": "\"L'article L132-1 du code de l'éducation, en vigueur depuis le 2 septembre 2019, dit que l'enseignement public des écoles maternelles et élémentaires est gratuit. L'article L132-2, en vigueur depuis l"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3160,
+    "match": "se I",
+    "snippet": "\"La synthèse Ipsos du rapport CNCDH 2025 porte sur une enquête du 25 novembre au 12 décembre 2025, auprès de 1 013 personnes représentatives de la population métropolitaine de 18 ans et plus, constitu"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3175,
+    "match": "te à",
+    "snippet": "\"Ipsos décrit cette vague comme menée à partir d'un access panel. Les graphiques de la série portent la mention face-à-face. La fiche ne choisit pas un mode d'enquête à la place de l'autre.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3181,
+    "match": "se I",
+    "snippet": "note: \"CNCDH, synthèse Ipsos. Gauche : sympathisants. Centre, LR-UDI et RN : proches. Ensemble : les 1 013 répondants.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3200,
+    "match": "te i",
+    "snippet": "\"« Tous les votants RN sont racistes » est faux. Dans le baromètre CNCDH de fin 2025, 29 % des proches du RN se disent « pas racistes du tout », et 54 % se disent « un peu » ou « plutôt » racistes. 54"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3213,
+    "match": "me e",
+    "snippet": "\"« Les femmes gagnent 10 % de moins » n'est aucun écart Insee du privé. 2024 : revenu 21,8 %, temps égal 14,0 %, même emploi 3,6 %. Le temps partiel est déjà sorti du calcul à 14 %. Demander une augme"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3217,
+    "match": "me e",
+    "snippet": "\"Le revenu salarial annuel est inférieur de 21,8 %. À temps de travail égal, l'écart net est de 14,0 %. Pour le même emploi dans le même établissement, il est de 3,6 %. En 2025, l'écart à temps égal p"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3217,
+    "match": "me é",
+    "snippet": "\"Le revenu salarial annuel est inférieur de 21,8 %. À temps de travail égal, l'écart net est de 14,0 %. Pour le même emploi dans le même établissement, il est de 3,6 %. En 2025, l'écart à temps égal p"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3223,
+    "match": "me e",
+    "snippet": "{ value: \"3,6 %\", label: \"Même emploi\", detail: \"Même établissement, 2024. 25 % des établissements, 40 % des équivalents temps plein. Pas une discrimination au sens strict.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3223,
+    "match": "me é",
+    "snippet": "{ value: \"3,6 %\", label: \"Même emploi\", detail: \"Même établissement, 2024. 25 % des établissements, 40 % des équivalents temps plein. Pas une discrimination au sens strict.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3231,
+    "match": "me e",
+    "snippet": "\"Pour le même emploi dans le même établissement, l'écart net en équivalent temps plein est de 3,6 %. C'est de l'ordre de 3 %. C'est la comparaison la plus resserrée, pas l'écart de départ. L'Insee écr"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3231,
+    "match": "me é",
+    "snippet": "\"Pour le même emploi dans le même établissement, l'écart net en équivalent temps plein est de 3,6 %. C'est de l'ordre de 3 %. C'est la comparaison la plus resserrée, pas l'écart de départ. L'Insee écr"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3256,
+    "match": "me e",
+    "snippet": "{ label: \"Même emploi\", value: 3.6 },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3290,
+    "match": "me e",
+    "snippet": "\"« Les femmes gagnent 10 % de moins que les hommes » est partiellement faux. L'écart existe, et 10 % n'est aucune des mesures Insee du privé en 2024 : 21,8 % de revenu salarial, 14,0 % à temps égal, 3"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3290,
+    "match": "me é",
+    "snippet": "\"« Les femmes gagnent 10 % de moins que les hommes » est partiellement faux. L'écart existe, et 10 % n'est aucune des mesures Insee du privé en 2024 : 21,8 % de revenu salarial, 14,0 % à temps égal, 3"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3329,
+    "match": "le I",
+    "snippet": "\"Le 6 septembre 2023, la fédération recense 15 600 sinistres liés aux violences de fin juin, pour 730 millions d'euros : 65 % du coût sur les biens des professionnels, 27 % sur ceux des collectivités,"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3469,
+    "match": "me a",
+    "snippet": "\"Public Sénat, le 25 août 2026, rapporte la phrase dite dans une vidéo de juin : prendre les 18 % qu'il situe à la Banque de France pour le compte de la BCE, « les foutre au feu », « il n'y en a plus "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3471,
+    "match": "me i",
+    "snippet": "\"Au 30 juin 2026, la même institution mesure que les non-résidents détiennent 58,4 % des titres de dette de long terme émis par les administrations publiques. Brûler ou geler le stock de la Banque de "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3471,
+    "match": "me o",
+    "snippet": "\"Au 30 juin 2026, la même institution mesure que les non-résidents détiennent 58,4 % des titres de dette de long terme émis par les administrations publiques. Brûler ou geler le stock de la Banque de "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3587,
+    "match": "te u",
+    "snippet": "\"Le même tableau sépare les produits. Les biens manufacturés sont importés à 64,1 %, les biens fabriqués à 85,7 %. Les services le sont à 9,4 %. L'administration publique, l'enseignement, la santé hum"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3671,
+    "match": "me u",
+    "snippet": "\"L'étude d'impact du projet de loi organique sur le système universel de retraite, datée du 24 janvier 2020, décrit le modèle : les cotisations versées par les actifs au titre de l'assurance vieilless"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3671,
+    "match": "me e",
+    "snippet": "\"L'étude d'impact du projet de loi organique sur le système universel de retraite, datée du 24 janvier 2020, décrit le modèle : les cotisations versées par les actifs au titre de l'assurance vieilless"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3707,
+    "match": "me u",
+    "snippet": "title: \"Étude d'impact du projet de loi organique relatif au système universel de retraite\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3714,
+    "match": "me u",
+    "snippet": "title: \"Avis sur le projet de loi organique relatif au système universel de retraite\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 3773,
+    "match": "me é",
+    "snippet": "\"L'article 225-1 du code pénal, en vigueur depuis le 1er septembre 2022, définit une discrimination comme une distinction fondée sur une liste. Pour l'ethnie, la nation, une prétendue race ou une reli"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4007,
+    "match": "me a",
+    "snippet": "\"Le même article écrit que, durant ces années, l'emploi salarié concurrentiel a progressé de 1,8 million. Les emplois attribués aux 35 heures sont une part de cette hausse, pas la hausse elle-même.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4014,
+    "match": "te e",
+    "snippet": "\"La période s'arrête en 2001. Cette fiche n'ouvre pas les années suivantes, ni un coût salarial, ni la compétitivité. « Ont détruit » n'est pas dans l'estimation. « Ont créé l'emploi de la période » n"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4034,
+    "match": "me a",
+    "snippet": "\"Elle retient les plus de 300 000 emplois nets, dont la moitié liée aux aides, et elle en fait la preuve que les 35 heures ont créé l'emploi. Le même article dit que l'emploi salarié a augmenté de 1,8"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4035,
+    "match": "te a",
+    "snippet": "\"« Un million d'emplois » dépasse aussi cette estimation. La lecture qui s'arrête au signe positif reste plus proche du texte que la destruction. Elle devient trop large dès qu'elle prend toute la hau"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4052,
+    "match": "me o",
+    "snippet": "note: \"Même ordre de grandeur : plus de 300 000 emplois nets sur 1997-2001, sous les hypothèses de la méthode.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4110,
+    "match": "te a",
+    "snippet": "label: \"La lecture qui s'arrête au corps\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4134,
+    "match": "te E",
+    "snippet": "publisher: \"Santé publique France, enquête Enabee\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4159,
+    "match": "me e",
+    "snippet": "\"Le même ensemble de travaux écrit une hausse de la consommation chez les adultes, liée à une offre plus large. Ce n'est pas une statistique française.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4172,
+    "match": "te à",
+    "snippet": "\"Le rapport ASTRACAN, sur l'État de Washington, l'Oregon et la Californie, décrit trois marchés côte à côte : licite, gris, illicite. Une partie de la production légale repart vers l'illicite faute de"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4185,
+    "match": "le u",
+    "snippet": "\"Le recul du marché noir n'a pas la même vitesse en Californie et au Canada. La fiche ne choisit pas un pays comme modèle unique.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4213,
+    "match": "te A",
+    "snippet": "title: \"Enquête ASTRACAN, Washington, Oregon, Californie\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4217,
+    "match": "te à",
+    "snippet": "note: \"Marchés licite, gris et illicite côte à côte. Le marché noir recule et persiste. États-Unis.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4231,
+    "match": "me é",
+    "snippet": "\"Lancet Public Health Europe (1991–2020) : ~364k décès/an liés au froid vs ~44k chaleur (ratio ~8:1). SPF France 2000–2010 : 3,9 % vs 1,2 %. Même sens — sous réchauffement le ratio devrait baisser (mê"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4238,
+    "match": "me o",
+    "snippet": "\"Ce n'est pas le même objet qu'un bulletin de canicule. Le froid agit dès des températures douces, avec un effet jusqu'à 21 jours. La chaleur forte agit vite, sur 0 à 3 jours.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4239,
+    "match": "me a",
+    "snippet": "\"La même agence publie des scénarios où la part attribuable à la chaleur monte si le réchauffement est fort, tandis que celle du froid baisse sans disparaître. « Bien plus » fige un bilan de 2000-2010"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4279,
+    "match": "te à",
+    "snippet": "label: \"La lecture qui s'arrête à 3,9 contre 1,2\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4288,
+    "match": "le e",
+    "snippet": "\"Elle rappelle que la chaleur du modèle est le haut de la distribution, sur trois jours, et que les scénarios de l'agence font monter cette part si le réchauffement est fort. Pour elle, « bien plus » "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4495,
+    "match": "de e",
+    "snippet": "\"Le Canada, la Suède et la Norvège sont des règles étrangères. Le fonds norvégien est alimenté par les recettes pétrolières de l'État, pas par les cotisations des salariés. Il ne se compare pas au rég"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4531,
+    "match": "me o",
+    "snippet": "\"Le document de travail du secrétariat général du Conseil d'orientation des retraites, du 18 décembre 2025, écrit qu'il n'engage pas le Conseil. Il décrit la capitalisation ainsi : les cotisations son"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4652,
+    "match": "te E",
+    "snippet": "\"Les taux cités sont ceux de l'enquête Emploi en France. Le focus du Conseil d'analyse économique résume des études sur les immigrés, personne née étrangère à l'étranger, pas sur la seule nationalité "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4658,
+    "match": "te E",
+    "snippet": "\"La phrase dit que les étrangers, comme groupe, ne travaillent pas et vivent du RSA. En 2024, dans l'enquête Emploi, 80,1 % des 15-64 ans ni étudiants ni retraités occupent un emploi. Le taux des pers"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4666,
+    "match": "te E",
+    "snippet": "detail: \"15-64 ans, ni étudiants ni retraités, logement ordinaire. Enquête Emploi.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4688,
+    "match": "te E",
+    "snippet": "\"Le dossier de l'Insee sur l'emploi, le chômage et les revenus du travail, édition 2025, mesure l'enquête Emploi 2024 sur les personnes de 15 à 64 ans qui ne sont ni étudiantes ni retraitées. 80,1 % o"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4689,
+    "match": "me e",
+    "snippet": "\"80,1 moins 17,7 font 62,4. 80,1 moins 22,6 font 57,5. Ce sont les taux que donnent les écarts publiés, pas une deuxième enquête. La majorité de chaque groupe est en emploi. Le même tableau dit autre "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4690,
+    "match": "me o",
+    "snippet": "\"À autres caractéristiques égales, l'Insee estime encore un écart : le taux d'emploi des étrangers hors Union européenne est inférieur de 17 points à celui des personnes de nationalité française. Ce n"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4698,
+    "match": "te E",
+    "snippet": "\"« Profitent du contribuable » n'est pas une ligne de l'enquête Emploi. Le focus de novembre 2021 du Conseil d'analyse économique, qui n'engage que ses auteurs, résume des travaux sur les immigrés : l"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4698,
+    "match": "te e",
+    "snippet": "\"« Profitent du contribuable » n'est pas une ligne de l'enquête Emploi. Le focus de novembre 2021 du Conseil d'analyse économique, qui n'engage que ses auteurs, résume des travaux sur les immigrés : l"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4712,
+    "match": "te E",
+    "snippet": "note: \"Insee, enquête Emploi 2024. Ensemble publié : 80,1 %. Français, étrangers et hors UE : 80,1 plus l'écart publié (+1,9, −17,7 et −22,6 points). Les binationaux français sont classés comme França"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4731,
+    "match": "te a",
+    "snippet": "\"Elle s'arrête aux taux. La majorité des étrangers de ce champ est en emploi, y compris hors Union européenne. L'écart de 17,7 points et celui de 22,6 points sont dans le même dossier. Ils empêchent d"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4741,
+    "match": "te E",
+    "snippet": "date: \"Enquête Emploi 2024\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4783,
+    "match": "me a",
+    "snippet": "\"Le 12 juin 2026, la même autorité met en demeure la chaîne de respecter le pluralisme, après avoir vu un mois de mars 2025 souvent univoque. Le Conseil d'État, le 13 février 2024, avait déjà dit que "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4795,
+    "match": "te e",
+    "snippet": "\"La décision du 24 juillet 2026 vise deux séquences. Le 2 juin 2025, une vidéo et les commentaires en plateau présentent des violences après une finale de football comme le fait de personnes issues de"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4875,
+    "match": "me a",
+    "snippet": "{ value: \"Un savoir-faire\", label: \"Ce que la division n'efface pas\", detail: \"Le même article du CNRS décrit des fermes, des monnaies, un artisanat du métal. Des peuples distincts partagent des techn"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4882,
+    "match": "me a",
+    "snippet": "\"Le Journal du CNRS, en s'appuyant sur des archéologues, écrit qu'au Ier siècle avant notre ère l'espace est une mosaïque d'une centaine de peuples. Chaque peuple-État a son gouvernement et son armée."
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4889,
+    "match": "le I",
+    "snippet": "\"« Les Français n'ont pas de racines » prend la pluralité gauloise et les frontières construites, et il en fait un vide. « Les Gaulois ne sont pas un peuple uni » reste proche de César et du CNRS pour"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4904,
+    "match": "me u",
+    "snippet": "\"Renan lui donne les frontières de 1789, qui ne sont ni naturelles ni nécessaires. Il ne lui donne pas la phrase « pas de racines ». Une nation construite a quand même une chronique.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4960,
+    "match": "me e",
+    "snippet": "{ value: \"1570-1580\", label: \"Le Parlement de Paris\", detail: \"Il casse des condamnations faute de preuves, selon le même entretien. Le reflux est politique et judiciaire.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4980,
+    "match": "ne e",
+    "snippet": "\"L'entretien date un phénomène européen. Il ne compte pas les victimes, et cette fiche n'invente pas ce total.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 4994,
+    "match": "ne à",
+    "snippet": "\"Elle dit que les bûchers de masse ne sont pas l'an mil, et qu'une image d'un Moyen Âge uniforme les y a placés. Viallet situe le paroxysme entre 1580 et 1630. Il situe aussi la naissance du phénomène"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5102,
+    "match": "te à",
+    "snippet": "\"L'INDEC mesure −1,3 % en 2024 et +4,4 % en 2025. L'année 2023 était déjà négative. En janvier 2024, le FMI inscrivait environ −2,8 % pour 2024. « Échec » s'arrête à cette baisse.\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5107,
+    "match": "te à",
+    "snippet": "\"En janvier 2024, le FMI écrivait déjà qu'une politique budgétaire serrée et la correction du change pèseraient sur la demande, avec environ −2,8 % en 2024, puis un rebond. La phrase qui s'arrête à « "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5126,
+    "match": "me i",
+    "snippet": "\"En novembre 2023, dernier mois complet avant le 10 décembre, l'INDEC mesure une inflation mensuelle de 12,8 % et un glissement annuel de 160,9 %. En octobre 2026, le même indice est à 2,2 % sur le mo"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5144,
+    "match": "me o",
+    "snippet": "\"Le déficit de 2,9 % et l'excédent de 1,8 % sont ceux du secteur public national. Le premier exclut le produit des fréquences 5G. Le scénario du FMI parlait, lui, d'un déficit d'environ 3 % et d'un ex"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5164,
+    "match": "te à",
+    "snippet": "label: \"La lecture qui s'arrête à 2024\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5166,
+    "match": "me a",
+    "snippet": "\"Elle retient −1,3 %, le pic de pauvreté à 52,9 % des personnes au premier semestre 2024, et la baisse de la demande que le FMI lui-même attribuait au serrage budgétaire. Pour elle, une année négative"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5276,
+    "match": "te à",
+    "snippet": "\"La projection officielle de l'Insee, jusqu'en 2070, porte sur le nombre d'habitants, l'âge, la fécondité et le solde migratoire. Elle ne contient pas de ligne religieuse. La projection privée de Pew,"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5301,
+    "match": "le e",
+    "snippet": "\"Les 17,4 % et les 18,0 % sont déjà le cumul demandé : la migration continue, la population comptée est plus jeune, et la fécondité du modèle est plus haute. Pour la France, Pew estime cette fécondité"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5308,
+    "match": "me e",
+    "snippet": "\"La transmission mesurée dans la même enquête est forte : 91 % des personnes élevées dans une famille musulmane se déclarent encore musulmanes, contre 67 % pour une famille catholique. Elle n'est pas "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5308,
+    "match": "te e",
+    "snippet": "\"La transmission mesurée dans la même enquête est forte : 91 % des personnes élevées dans une famille musulmane se déclarent encore musulmanes, contre 67 % pour une famille catholique. Elle n'est pas "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5322,
+    "match": "me o",
+    "snippet": "\"Le 10 % de 2019-2020 et le 8,8 % de Pew en 2016 ne sont pas le même objet. Le premier est une déclaration, de 18 à 59 ans. Le second est l'estimation d'un institut étranger, tous âges, avec sa propre"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5324,
+    "match": "ne à",
+    "snippet": "\"1,70 est la fécondité haute de l'Insee, pour toutes les femmes, à partir de 2030. Elle mène à 70,8 millions d'habitants en 2070. Elle ne recalcule pas une part religieuse, et elle n'est pas le scénar"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5346,
+    "match": "te à",
+    "snippet": "\"Elle peut ajouter la graphie Mohamed, de 25 garçons en 1946 à 1 790 en 2025, et le lien mesuré en 2008-2009 : un prénom classé arabo-musulman correspond alors dans 82 % des cas à une origine maghrébi"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5350,
+    "match": "te a",
+    "snippet": "label: \"La lecture qui s'arrête aux scénarios publiés\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5353,
+    "match": "me e",
+    "snippet": "\"La courbe de prénoms compte une graphie de l'état civil. Dans la même enquête, 23 % des petits-enfants d'immigrés maghrébins portent encore un prénom de cette classe, et le rang 21 de Mohamed en 2025"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5409,
+    "match": "te à",
+    "snippet": "\"« Les musulmans font le grand remplacement, car ils font plus d'enfants que les Français blancs » nomme deux catégories que l'Insee ne publie pas. En 2021, les femmes nées à l'étranger ont un indicat"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5553,
+    "match": "me é",
+    "snippet": "{ value: \"3,02 Md€\", label: \"Même écart, Orange\", detail: \"Même règle, même année. L'ancienne direction des télécommunications a été scindée avec La Poste en 1991.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5553,
+    "match": "me a",
+    "snippet": "{ value: \"3,02 Md€\", label: \"Même écart, Orange\", detail: \"Même règle, même année. L'ancienne direction des télécommunications a été scindée avec La Poste en 1991.\" },"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5597,
+    "match": "te a",
+    "snippet": "label: \"La lecture qui s'arrête au socle\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5638,
+    "match": "te o",
+    "snippet": "{ value: \"23 oct. 2026\", label: \"Enquête ouverte à Trappes\", detail: \"Assassinat et tentatives, entreprise terroriste, circonstance de race, d'ethnie, de nation ou de religion. Garde à vue. Pas une co"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5658,
+    "match": "te e",
+    "snippet": "\"Le 23 octobre 2026, le parquet national antiterroriste se saisit des faits de Trappes et ouvre une enquête de flagrance. Les chefs sont l'assassinat et les tentatives d'assassinat en relation avec un"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5681,
+    "match": "te a",
+    "snippet": "label: \"La lecture qui s'arrête au fichier annuel\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5683,
+    "match": "te o",
+    "snippet": "\"Elle retient que 59 % des délits de 2025 sont des injures, des provocations ou des diffamations, et que la loi ne sépare plus la couleur de la religion. Pour elle, une enquête ouverte n'est pas encor"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5776,
+    "match": "me e",
+    "snippet": "\"En 1981, le gouvernement engage une relance de la consommation populaire et de l'emploi alors que la plupart des partenaires mènent des politiques restrictives. Ce n'est pas un mythe polémique : Mitt"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 5778,
+    "match": "se a",
+    "snippet": "\"Le 23 mars 1983, Mitterrand reconnaît à la télévision le « déficit insupportable » du commerce extérieur et l'endettement qui en découle (vie-publique). L'OFCE, dans son ouvrage 2022 sur l'économie f"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 6053,
+    "match": "me o",
+    "snippet": "\"« La Californie a déjà prouvé… » — version courte : taxe fortune du même ordre, startupeurs ont fui, on projette Zucman. Variante fine : même famille, réaction probable, voire plus forte si 2 %/an pl"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 6066,
+    "match": "me o",
+    "snippet": "heading: \"Prop. 40 : même famille, pas le même ordre, pas appliquée\","
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 6069,
+    "match": "me o",
+    "snippet": "\"Même famille que Zucman : on taxe le stock de patrimoine des ultra-riches, pas seulement le flux de revenus. Pas le même ordre : one-shot 5 % au-delà de 1 Md$ vs plancher annuel 2 % au-delà de 100 M€"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "line": 6120,
+    "match": "me é",
+    "snippet": "note: \"Imposition permanente du patrimoine à barème élevé : plafonnement (ou équivalent) requis.\","
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 82,
+    "match": "te u",
+    "snippet": "title: \"L'AME coûte une fortune et attire les migrants\","
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 88,
+    "match": "te e",
+    "snippet": "\"Des accès aux soins pour personnes sans couverture complète existent sous d'autres noms ailleurs (urgences / NHS entitlements). Le coût AME (~1,5 Md€) se discute en partage du budget — pas comme fort"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 148,
+    "match": "te u",
+    "snippet": "\"« L'AME coûte une fortune et attire les migrants » est très exagéré. Coût réel ~1,47 Md€ en 2025. « Attire » n'est pas un résultat de tableau. Débattez du dispositif avec le chiffre ; pas avec l'aima"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 185,
+    "match": "me o",
+    "snippet": "\"Le HCFiPS publie une évaluation de fraude sociale autour de 14 Md€ (potentiel). Ce n'est pas le même objet que les 2 Md€ détectés.\","
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 248,
+    "match": "de o",
+    "snippet": "\"Tout enfant né en France de parents étrangers acquiert la nationalité française à sa majorité s'il a sa résidence en France et une résidence habituelle d'au moins cinq ans depuis l'âge de onze ans (a"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 452,
+    "match": "me o",
+    "snippet": "{ value: \"1 800 €\", label: \"Montant viral\", detail: \"Aucun barème officiel sous ce libellé.\" },"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 528,
+    "match": "me o",
+    "snippet": "\"Des métiers pénibles, des écarts d'espérance de vie selon le diplôme ou le revenu : sujets documentés. Ils ne valident pas un universel.\","
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 580,
+    "match": "me o",
+    "snippet": "\"Le même outil sert des buts opposés : riz doré (bêta-carotène face à la carence en vitamine A), papaye résistante à un virus, usines végétales à médicaments — ou modèles de tolérance aux herbicides a"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "line": 754,
+    "match": "de e",
+    "snippet": "\"Chez les enfants et adolescents exposés (iode 131 via le lait surtout) : plus de 6 000 cancers de la thyroïde enregistrés jusqu'en 2005 ; une large part est liée à l'accident. La plupart se soignent "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 47,
+    "match": "me a",
+    "snippet": "detail: \"Même rapport, même année. Seuil de référence : 50 %.\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 157,
+    "match": "te I",
+    "snippet": "detail: \"Enquête Insee-Ined, collecte de juillet 2019 à novembre 2020, France métropolitaine.\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 360,
+    "match": "me e",
+    "snippet": "\"Même en lisant les parts de mis en cause à côté de 9,1 %, les pourcentages publiés par le SSMSI pour les vols dans les véhicules, les cambriolages et les vols violents sans arme restent supérieurs à "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 534,
+    "match": "me é",
+    "snippet": "\"Pour elle, le même écart est un fait de rappel à une offre, pas un portrait du pays. Le protocole isole une consonance de nom. Il ne dit pas le motif du recruteur, il ne suit pas jusqu'au contrat, il"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 571,
+    "match": "me e",
+    "snippet": "\"La Dares a publié un testing sur CV. Quatre candidatures — femme et homme, identité à consonance française et identité à consonance maghrébine — ont été envoyées en réponse à 2 400 offres réelles, en"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 633,
+    "match": "me e",
+    "snippet": "argumentaireCourt: \"« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas à l'Insee. Secteur privé, 2024 : écart de revenu 21,8 %, 14,0 % à temps de travail égal, 3,6 % pour le même em"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 633,
+    "match": "me é",
+    "snippet": "argumentaireCourt: \"« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas à l'Insee. Secteur privé, 2024 : écart de revenu 21,8 %, 14,0 % à temps de travail égal, 3,6 % pour le même em"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 637,
+    "match": "me e",
+    "snippet": "\"Le revenu salarial, qui inclut le temps partiel et les périodes sans emploi, est inférieur de 21,8 % pour les femmes. À temps de travail identique, l'écart de salaire net est de 14,0 %. Pour le même "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 637,
+    "match": "me é",
+    "snippet": "\"Le revenu salarial, qui inclut le temps partiel et les périodes sans emploi, est inférieur de 21,8 % pour les femmes. À temps de travail identique, l'écart de salaire net est de 14,0 %. Pour le même "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 638,
+    "match": "me e",
+    "snippet": "\"L'Insee écrit que ce 3,6 % n'est pas, au sens strict, une mesure de discrimination : l'expérience, l'ancienneté et le diplôme ne sont pas neutralisés, et le calcul ne porte que sur les établissements"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 653,
+    "match": "me e",
+    "snippet": "label: \"Même emploi, même établissement\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 653,
+    "match": "me é",
+    "snippet": "label: \"Même emploi, même établissement\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 668,
+    "match": "me e",
+    "snippet": "\"En comparant les femmes et les hommes qui exercent le même emploi dans le même établissement, l'écart net en équivalent temps plein tombe à 3,6 % en 2024. Le calcul n'est possible que là où les deux "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 668,
+    "match": "me é",
+    "snippet": "\"En comparant les femmes et les hommes qui exercent le même emploi dans le même établissement, l'écart net en équivalent temps plein tombe à 3,6 % en 2024. Le calcul n'est possible que là où les deux "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 692,
+    "match": "me e",
+    "snippet": "{ label: \"Même emploi\", value: 3.6 },"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 719,
+    "match": "me e",
+    "snippet": "\"« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas aux mesures de l'Insee. Secteur privé, 2024 (Insee Focus n° 377) : écart de revenu salarial 21,8 % (22 060 € contre 28 220 €), do"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 719,
+    "match": "me é",
+    "snippet": "\"« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas aux mesures de l'Insee. Secteur privé, 2024 (Insee Focus n° 377) : écart de revenu salarial 21,8 % (22 060 € contre 28 220 €), do"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 752,
+    "match": "me a",
+    "snippet": "detail: \"Même seuil, même année, personnes de 18 ans ou plus.\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 859,
+    "match": "me a",
+    "snippet": "\"RTE indique que le nucléaire a augmenté de 11,3 TWh par rapport à 2024 (+3 %), troisième année de hausse après le point bas de 2022 lié à la corrosion sous contrainte. Le gestionnaire écrit qu'entre "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 875,
+    "match": "me o",
+    "snippet": "\"Le SDES, dans les chiffres clés de l'énergie 2026, retient une production nette d'électricité de 559 TWh et le même ordre de grandeur nucléaire, 373 TWh. L'écart de total avec les 547,5 TWh de RTE ti"
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 952,
+    "match": "me a",
+    "snippet": "detail: \"Premier ratio de l'OCDE en 2024, deuxième année consécutive.\","
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 1343,
+    "match": "me o",
+    "snippet": "\"449 personnes ont été arrêtées pour des infractions liées au terrorisme, dont 289 dans la catégorie djihadiste. 320 condamnations pour terrorisme djihadiste ont été prononcées dans l'UE en 2024. Une "
+  },
+  {
+    "file": "poncifs.ts",
+    "line": 1386,
+    "match": "se e",
+    "snippet": "note: \"Accès au rapport et aux synthèses, dont la synthèse en français.\","
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 97,
+    "match": "me e",
+    "snippet": "'Le revenu salarial, qui inclut le temps partiel et les périodes sans emploi, est inférieur de 21,8 % pour les femmes. À temps de travail identique, l\\'écart de salaire net est de 14,0 %. Pour le même"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 97,
+    "match": "me é",
+    "snippet": "'Le revenu salarial, qui inclut le temps partiel et les périodes sans emploi, est inférieur de 21,8 % pour les femmes. À temps de travail identique, l\\'écart de salaire net est de 14,0 %. Pour le même"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 98,
+    "match": "me e",
+    "snippet": "'L\\'Insee écrit que ce 3,6 % n\\'est pas, au sens strict, une mesure de discrimination : l\\'expérience, l\\'ancienneté et le diplôme ne sont pas neutralisés, et le calcul ne porte que sur les établissem"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 155,
+    "match": "me o",
+    "snippet": "'Angle encore ouvert : Le SDES, dans les chiffres clés de l\\'énergie 2026, retient une production nette d\\'électricité de 559 TWh et le même ordre de grandeur nucléaire, 373 TWh. L\\'écart de total ave"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 332,
+    "match": "me o",
+    "snippet": "'Angle encore ouvert : 0,001 et 0,01 mSv par an ne sont pas des doses mesurées sur un site ouvert. Deux dossiers ne donnent pas le même ordre de grandeur. Un modèle peut être révisé. Ni le poncif ni l"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 409,
+    "match": "me a",
+    "snippet": "'Angle encore ouvert : ne pas lire 19,6 g français et une intensité allemande ancienne dans la même phrase. Cette fiche ne publie pas un nombre de grammes allemands qu\\'elle n\\'a pas repris d\\'une sér"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 539,
+    "match": "me e",
+    "snippet": "'Face aux séries, le raccourci consiste à passer à côté de ceci : En ligne directe, chaque enfant bénéficie d\\'un abattement de 100 000 € sur la part reçue de chaque parent. En dessous, il n\\'y a pas "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 546,
+    "match": "me e",
+    "snippet": "'En ligne directe, chaque enfant bénéficie d\\'un abattement de 100 000 € sur la part reçue de chaque parent. En dessous, il n\\'y a pas de droits. Au-dessus, le barème est progressif. Le taux le plus h"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 561,
+    "match": "te a",
+    "snippet": "'Dans le débat, « L\\'université française coûte aussi cher qu\\'aux États-Unis » se défend encore avec des éléments de langage qui ferment la discussion avant d\\'ouvrir les sources.',"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 725,
+    "match": "me o",
+    "snippet": "'Angle encore ouvert : 2 921 milliards d\\'euros sont la dette négociable de l\\'État au 31 octobre 2026. 2 851 milliards, dans la statistique de la Banque de France, sont l\\'encours brut des titres de "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 744,
+    "match": "le e",
+    "snippet": "'En 1992, l\\'American Economic Review publie un sondage d\\'économistes. La phrase « un plafond de loyers réduit la quantité et la qualité des logements disponibles » recueille le plus fort accord des "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 771,
+    "match": "te a",
+    "snippet": "'Des violences ont lieu. Au printemps 2023, une commission d\\'enquête a recensé 73 manifestations émaillées de violences, et le ministère de l\\'Intérieur a communiqué des blessés et des dégradations. "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 822,
+    "match": "te e",
+    "snippet": "'Ce classement ne dit pas que chaque femme musulmane est obligée de le porter, ni que tout tissu sur une tête est un signe. L\\'obligation religieuse, son étendue et les désaccords entre croyants sont "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1041,
+    "match": "te E",
+    "snippet": "'Les descendants, dans l\\'enquête Emploi de la même publication, sont 31,6 % en Seine-Saint-Denis et 14,8 % à Paris, parmi les personnes en logement ordinaire. Les deux pourcentages ne s\\'additionnent"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1143,
+    "match": "me a",
+    "snippet": "'Angle encore ouvert : L\\'écart de diplôme avec l\\'électorat de Marine Le Pen est dans le tableau de 2022. Cette fiche n\\'en fait pas un écart de quotient intellectuel, ni de culture. L\\'absence de di"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1144,
+    "match": "me e",
+    "snippet": "'Angle encore ouvert : « On peut tout faire en autodidacte » va au-delà. Cette fiche n\\'ouvre pas les activités dont l\\'exercice demande un titre. Elle dit que les enquêtes citées ne transforment pas "
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1148,
+    "match": "me a",
+    "snippet": "'Angle encore ouvert : le sondage de 2012 mélange toutes les filières dans 805 réponses. 70 % est une case dont l\\'effectif n\\'est pas donné. Médecine, prépas et écoles de commerce figurent aussi de l"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1224,
+    "match": "te à",
+    "snippet": "'Angle encore ouvert : Ipsos décrit cette vague comme menée à partir d\\'un access panel. Les graphiques de la série portent la mention face-à-face. La fiche ne choisit pas un mode d\\'enquête à la plac"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1242,
+    "match": "me e",
+    "snippet": "'Le revenu salarial annuel est inférieur de 21,8 %. À temps de travail égal, l\\'écart net est de 14,0 %. Pour le même emploi dans le même établissement, il est de 3,6 %. En 2025, l\\'écart à temps égal"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1242,
+    "match": "me é",
+    "snippet": "'Le revenu salarial annuel est inférieur de 21,8 %. À temps de travail égal, l\\'écart net est de 14,0 %. Pour le même emploi dans le même établissement, il est de 3,6 %. En 2025, l\\'écart à temps égal"
+  },
+  {
+    "file": "visions-complements.ts",
+    "line": 1432,
+    "match": "me o",
+    "snippet": "'Angle encore ouvert : l\\'effet sur le tissu productif des départs d\\'actionnaires de référence (IPP / France Stratégie) n\\'est pas le même objet que le rendement de l\\'impôt. C\\'est sur ce point que "
+  }
+]

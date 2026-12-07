@@ -1,0 +1,832 @@
+[
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "fonctionnaires-coutent-plus-que-pib",
+    "verdict": "partiellement-vrai",
+    "kind": "arg-judgment",
+    "judgment": "faux : une composante des comptes ne dépasse pas le PIB dans ce sens"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "boomers-tout-vole",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur déguisé en fait. Aucune série ne « prouve un vol » génération"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "jeunes-tous-feignants",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur total (« tous »). Contredit par l'existence même de l'emploi "
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "ecologie-religion-bobos",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur. Le GIEC et le Haut conseil pour le climat publient des faits"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "critiquer-mon-camp-mal",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur pur. Aucun indicateur ne place un camp « objectivement » du c"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "democratie-arnaque-chef",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur. Les élections françaises sont organisées et contrôlées ; « a"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "etat-forcement-pourri",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement total. Routes, écoles, hôpitaux, justice, stats publiques existent. « T"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "riches-exproprier-vol",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement de valeur. Le droit de propriété est constitutionnel ; « fortune = vol "
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "medias-tous-menteurs",
+    "verdict": "non-etabli",
+    "courtStart": "Jugement circulaire. « Tous mentent » sauf l'exception confortable : aucun critè"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "police-raciste-systemique",
+    "verdict": "non-etabli",
+    "courtStart": "« Systémiquement » est un jugement. L'article 12 dit qu'une force publique est n"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "violences-policieres-vrai-probleme",
+    "verdict": "non-etabli",
+    "courtStart": "« Le vrai problème » classe des sujets. Aucune série ouverte ne range les violen"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "controles-facies-racisme-etat",
+    "verdict": "non-etabli",
+    "courtStart": "« Prouvent le racisme d'État » ajoute un mobile. Aucune enquête de contrôles n'e"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "justice-laxiste-ou-severe",
+    "verdict": "non-etabli",
+    "courtStart": "« Laxiste » et « trop sévère avec les pauvres » sont deux jugements opposés. Auc"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "desarmer-la-police",
+    "verdict": "non-etabli",
+    "courtStart": "« Il faut » est un choix. L'article 12 dit qu'une force publique est nécessaire."
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "assimilation-depassee-raciste",
+    "verdict": "partiellement-faux",
+    "courtStart": "« Dépassée » se heurte au code. L'article 21-24, en vigueur, exige l'assimilatio"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "parler-immigration-jeu",
+    "verdict": "non-etabli",
+    "courtStart": "« Faire le jeu » est une intention. L'article 11 protège la libre communication."
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "medias-tous-de-droite",
+    "verdict": "trop-categorique",
+    "courtStart": "« Tous » dépasse le paysage. L'Arcom suit le service public et des éditeurs priv"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "bollore-controle-tout",
+    "verdict": "non-etabli",
+    "courtStart": "« Tous les médias » et « propagande » ne sont pas mesurés ici. L'Arcom suit plus"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "service-public-entierement-gauche",
+    "verdict": "trop-categorique",
+    "courtStart": "« Entièrement » dépasse les relevés. En 2025, l'Arcom met en garde France Cultur"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "medias-service-du-capital",
+    "verdict": "non-etabli",
+    "courtStart": "« Au service du capital » est une intention. L'Arcom publie des temps de parole "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "patriarcat-toutes-inegalites",
+    "verdict": "non-etabli",
+    "courtStart": "« Toutes » et « explique » font d'un mot la cause unique. Aucune série ouverte n"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "enfants-trans-sans-reserve",
+    "verdict": "trop-categorique",
+    "courtStart": "« Sans réserve » dépasse l'avis. Le 25 février 2022, l'Académie demande une gran"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "ecriture-inclusive-progres",
+    "verdict": "non-etabli",
+    "courtStart": "« Progrès » est un jugement. La circulaire du 21 novembre 2017 demande de ne pas"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "culture-du-viol-generalisee",
+    "verdict": "non-etabli",
+    "courtStart": "« Généralisée » est une étendue. L'article 222-23 définit le viol. Il ne dit pas"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "hommes-structurellement-dominants",
+    "verdict": "non-etabli",
+    "courtStart": "« Structurellement » et « dominants » font un seul rang. Aucun indice ouvert ne "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "capitalisme-tous-les-maux",
+    "verdict": "non-etabli",
+    "courtStart": "« Tous les maux » est un jugement. L'Insee définit le PIB comme la valeur ajouté"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "patrons-tous-exploiteurs",
+    "verdict": "non-etabli",
+    "courtStart": "« Tous » et « exploiteurs » sont un jugement. Le SMIC est un plancher de salaire"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "dette-on-se-doit-a-nous-memes",
+    "verdict": "partiellement-faux",
+    "courtStart": "« À nous-mêmes » est faux pour la majorité du stock. Agence France Trésor, 31 dé"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "ruissellement-ne-marche-pas",
+    "verdict": "non-etabli",
+    "courtStart": "« Ne marche pas » juge un mécanisme. L'Insee, début 2024, donne la répartition d"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "privilege-blanc",
+    "verdict": "trop-categorique",
+    "courtStart": "Le testing mesure un écart de rappels, pas un privilège général. Dares, 2019-202"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "universalisme-leurre",
+    "verdict": "non-etabli",
+    "courtStart": "« Leurre » est un jugement. L'article 1er pose l'égalité devant la loi sans dist"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "france-coloniale-page",
+    "verdict": "non-etabli",
+    "courtStart": "« N'a jamais tourné la page » est un jugement. Les Archives nationales écrivent "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "francais-souche-discrimines",
+    "verdict": "non-etabli",
+    "courtStart": "« Français de souche » n'est pas une catégorie de l'Insee, ni de l'article 225-1"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "climat-justifie-decroissance",
+    "verdict": "non-etabli",
+    "courtStart": "« Justifie » est un choix. L'Insee définit le PIB comme la valeur ajoutée de l'a"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "riches-polluent-100-fois",
+    "verdict": "tres-exagere",
+    "courtStart": "« 100 fois » dépasse les rapports publiés. Insee, émissions indirectes : les 10 "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "macron-extreme-droite",
+    "verdict": "non-etabli",
+    "courtStart": "Les deux étiquettes sont des jugements. L'article 5 dit que le président veille "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "elections-truquees",
+    "verdict": "non-etabli",
+    "courtStart": "« Truquées » n'est pas établi par les pages ouvertes. La Constitution charge le "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "ue-detruit-les-nations",
+    "verdict": "trop-categorique",
+    "courtStart": "« Volontairement détruit » n'est pas le traité. L'article 4 dit que l'Union resp"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "islam-compatible-republique",
+    "verdict": "partiellement-faux",
+    "courtStart": "La phrase vise l'islam, les textes. Verset 5, 38 : couper la main, absente de l'"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "musulmans-france-respect-republique",
+    "verdict": "trop-categorique",
+    "courtStart": "« Ne respectent pas » vise le groupe entier. TeO2, 18-59 ans, 2019-2020 : 58 % d"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "moderniser-islam-plus-musulman",
+    "verdict": "non-etabli",
+    "courtStart": "« Vrai » n'est pas une case. Le verset 15, 9 dit le Coran gardé. Le verset 2, 10"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "islamophobie-racisme-aujourdhui",
+    "verdict": "trop-categorique",
+    "courtStart": "L'article 225-1 met la religion dans la même liste que l'ethnie, la nation et un"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "musulmans-majorite-moderes",
+    "verdict": "non-etabli",
+    "courtStart": "« Modérés » et « majorité » ne sont pas une case d'un tableau ouvert ici. Aucune"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "separatisme-invente-par-la-droite",
+    "verdict": "non-etabli",
+    "courtStart": "« Inventé par la droite » nomme un camp. La consolidation de la loi de 1905 cite"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "voile-interdit-discriminatoire",
+    "verdict": "trop-categorique",
+    "courtStart": "Deux lois, deux objets. 15 mars 2004 : signes ostensibles à l'école publique. 11"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "freres-musulmans-marginaux",
+    "verdict": "non-etabli",
+    "courtStart": "Le 21 mai 2025, l'Intérieur publie un rapport sur les Frères musulmans et l'isla"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "critiquer-islam-stigmatise",
+    "verdict": "trop-categorique",
+    "courtStart": "L'article 11 protège la libre communication, sauf les abus que la loi fixe. La l"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "plus-de-classes-moyennes",
+    "verdict": "faux",
+    "courtStart": "« Plus de classes moyennes » est faux sous la définition Insee des ménages média"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "france-en-faillite",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. « En faillite » n'est pas un statut Insee. 2025 : déficit 5,1 % du"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "oqtf-en-48h",
+    "verdict": "faux",
+    "courtStart": "« Tous » et « 48 h » sont faux. 2025 : 156 180 mesures d'éloignement prononcées,"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "sans-papiers-aucun-droit",
+    "verdict": "faux",
+    "courtStart": "« Droit à rien » est faux. Service-public : AME sous conditions de résidence et "
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "hlm-pour-immigres",
+    "verdict": "tres-exagere",
+    "courtStart": "« C'est pour les immigrés » est très exagéré. Insee, début 2024 : 82,5 % des loc"
+  },
+  {
+    "file": "poncifs-nouveaux.ts",
+    "slug": "hopital-public-seffondre",
+    "verdict": "tres-exagere",
+    "courtStart": "« S'effondre » est très exagéré. Fin 2024 : 367 100 lits (−0,6 % sur un an, −11,"
+  },
+  {
+    "file": "poncifs-shorts-eco.ts",
+    "slug": "ia-remplace-90-emplois-bureau",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Aucune publication OCDE ne pose 90 % des emplois de bureau détruit"
+  },
+  {
+    "file": "poncifs-shorts-epenser.ts",
+    "slug": "inversion-poles-fin-du-monde",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Les inversions existent (lente, fréquente géologiquement). USGS/NA"
+  },
+  {
+    "file": "poncifs-shorts-pol.ts",
+    "slug": "brics-detruisent-dollar-annee",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Diversification progressive des réserves : réelle. « Détruire dès "
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "slug": "bac-donne-a-tout-le-monde",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Le taux de réussite est haut (souvent >80–90 % selon sessions/fili"
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "slug": "avion-une-fois-detruit-planete",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Un vol long-courrier pèse lourd pour un individu. L'aviation n'est"
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "slug": "chatgpt-qi-doctorat",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Impressionnant sur du texte. Hallucinations, absence de responsabi"
+  },
+  {
+    "file": "poncifs-shorts-salve2.ts",
+    "slug": "moyen-age-que-obscurantisme",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Violences et limites réelles. Universités, cathédrales, échanges, "
+  },
+  {
+    "file": "poncifs-shorts-sante.ts",
+    "slug": "sucre-plus-addictif-cocaine",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Le sucre active la récompense et pose des risques (caries, obésité"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "dechets-nucleaires",
+    "verdict": "faux",
+    "courtStart": "« On ne sait pas traiter les déchets nucléaires » est faux pour le procédé franç"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "dechets-enterres",
+    "verdict": "faux",
+    "courtStart": "« Enterrer les déchets irradie la planète » est faux pour le rayonnement direct."
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "reacteur-bombe",
+    "verdict": "faux",
+    "courtStart": "« Une centrale peut exploser comme une bombe atomique » est faux. Le combustible"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "eolien-solaire-rien",
+    "verdict": "faux",
+    "courtStart": "« L'éolien et le solaire ne produisent rien » est faux. RTE, 2025 : éolien 49,6 "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "sortie-nucleaire-100",
+    "verdict": "trop-categorique",
+    "courtStart": "L'Allemagne n'est pas à 100 % renouvelable. RTE, 2024 : charbon ~20 % de l'élect"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "foret-disparait",
+    "verdict": "faux",
+    "courtStart": "« La forêt française disparaît » est faux pour la surface. IGN : 17,6 millions d"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "patrimoine-1-pourcent",
+    "verdict": "faux",
+    "courtStart": "« Les 1 % détiennent 99 % du patrimoine » est faux. Insee, début 2024 : le 1 % l"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "rsa-smic",
+    "verdict": "faux",
+    "courtStart": "Personne seule : environ 586 € côté RSA, prime de Noël comprise, contre environ "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "licenciement-interdit",
+    "verdict": "faux",
+    "courtStart": "« On ne peut pas licencier en France » est faux. Le licenciement pour motif pers"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "heures-sup-interdites",
+    "verdict": "faux",
+    "courtStart": "« Les heures supplémentaires sont interdites depuis les 35 heures » est faux. À "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "succession-60",
+    "verdict": "faux",
+    "courtStart": "« 60 % dès le premier euro » est faux pour un enfant. Abattement de 100 000 € pa"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "universite-etats-unis",
+    "verdict": "faux",
+    "courtStart": "« Aussi cher qu'aux États-Unis » est faux pour les droits publics. Rentrée 2026-"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "pisa-derniere",
+    "verdict": "faux",
+    "courtStart": "« La France est dernière à PISA » est faux. PISA 2022, mathématiques : 474 point"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "francais-travaillent-moins",
+    "verdict": "faux",
+    "courtStart": "« Les Français travaillent le moins au monde » est faux pour les heures par pers"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "jeune-sur-quatre",
+    "verdict": "faux",
+    "courtStart": "« Un jeune sur quatre est au chômage » est faux. Insee, moyenne 2025 : le taux d"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "delinquance-cachee",
+    "verdict": "faux",
+    "courtStart": "« Les chiffres de la délinquance sont cachés » est faux. Le SSMSI publie le bila"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "carte-qi",
+    "verdict": "trop-categorique",
+    "courtStart": "La carte qui met l'Afrique subsaharienne sous 70 ne tient pas : revue systématiq"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "total-profits-france",
+    "verdict": "trop-categorique",
+    "courtStart": "Groupe TotalEnergies, 2024 : résultat net 15,8 G$, mondial. Plafond commercial 1"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "ce-sont-des-fascistes",
+    "verdict": "trop-categorique",
+    "courtStart": "« Ce sont des fascistes » dépasse le mot. L'Académie : mouvement italien, 1919, "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "vrai-communisme",
+    "verdict": "trop-categorique",
+    "courtStart": "L'essai est écrit : URSS 1977 et la Chine se disent socialistes. En 1981, le Par"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "equateur-annule-dette",
+    "verdict": "faux",
+    "courtStart": "L'Équateur n'a pas annulé sa dette : défaut en 2008 sur 3,2 Md$, rachat de 91 % "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "manifestations-violence",
+    "verdict": "faux",
+    "courtStart": "Une manifestation se déclare. Le dossier demande la sécurité des personnes et de"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "voile-pas-religieux",
+    "verdict": "faux",
+    "courtStart": "Le Conseil d'État, le 27 septembre 2024, range le voile islamique parmi les sign"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "arn-modifie-adn",
+    "verdict": "faux",
+    "courtStart": "L'Inserm écrit que l'ARN du vaccin entre dans le cytoplasme, pas dans le noyau, "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "bio-sans-pesticides",
+    "verdict": "faux",
+    "courtStart": "L'INAO rappelle que des produits phytopharmaceutiques sont autorisés en agricult"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "5g-cancer",
+    "verdict": "trop-categorique",
+    "courtStart": "L'Anses juge peu probable un risque nouveau de la 5G autour de 3,5 GHz. Autour d"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "france-neoliberale",
+    "verdict": "trop-categorique",
+    "courtStart": "En 2025, l'Insee compte 57,3 % du PIB de dépenses publiques. Dans le tableau eur"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "liberte-blesse-minorite",
+    "verdict": "trop-categorique",
+    "courtStart": "L'article 11 de 1789 protège la libre communication, sauf les abus que la loi dé"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "blancs-victimes-racisme",
+    "verdict": "faux",
+    "courtStart": "L'article 225-1 du code pénal vise l'appartenance ou la non-appartenance, vraie "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "richesse-esclavage-seul",
+    "verdict": "trop-categorique",
+    "courtStart": "Le décret du 27 avril 1848 abolit l'esclavage dans les colonies. Le PIB mesure l"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "argent-magique-bce",
+    "verdict": "trop-categorique",
+    "courtStart": "La BCE achète des titres sur le marché secondaire pour viser 2 % d'inflation. El"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "grand-remplacement",
+    "verdict": "trop-categorique",
+    "courtStart": "En 2024, les immigrés sont 11,2 % de la population hors Mayotte, contre 5,0 % en"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "aides-captees-immigres",
+    "verdict": "faux",
+    "courtStart": "En 2021, ces prestations pèsent 2 410 € dans le niveau de vie des immigrés et 1 "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "francais-souche-villes",
+    "verdict": "faux",
+    "courtStart": "En 2020-2021, les immigrés sont 31,6 % en Seine-Saint-Denis, 20,1 % à Paris et 1"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "rechauffement-cycle-naturel",
+    "verdict": "faux",
+    "courtStart": "Météo-France estime à +1,8 °C le réchauffement dû aux activités humaines, et à +"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "vaccins-covid-tues",
+    "verdict": "trop-categorique",
+    "courtStart": "Les rapports de l'ANSM pour 2023-2024 confirment le profil de sécurité des vacci"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "penetration-non-enthousiaste",
+    "verdict": "trop-categorique",
+    "courtStart": "Le viol, à l'article 222-23, est une pénétration par violence, contrainte, menac"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "vote-gauche-plus-intelligents",
+    "verdict": "trop-categorique",
+    "courtStart": "« Plus cultivés et plus intelligents » dépasse les enquêtes. En 1956, ce vote ét"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "sciences-sociales-moins-de-valeur",
+    "verdict": "non-etabli",
+    "courtStart": "« Moins de valeur réelle » n'est pas une mesure. Aucune série lue ne classe la s"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "lisnard-enieme-macroniste",
+    "verdict": "faux",
+    "courtStart": "« Lisnard est un énième macroniste » est faux comme étiquette. Le 31 mars 2026, "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "votants-rn-tous-racistes",
+    "verdict": "faux",
+    "courtStart": "« Tous les votants RN sont racistes » est faux. CNCDH, fin 2025, 1 013 adultes :"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "femmes-gagnent-10-pourcent",
+    "verdict": "partiellement-faux",
+    "courtStart": "« Les femmes gagnent 10 % de moins » n'est aucun écart Insee du privé. 2024 : re"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "assurance-payera-les-casses",
+    "verdict": "faux",
+    "courtStart": "« On s'en fout des casses, l'assurance payera » est faux. L'indemnité sort des p"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "bruler-dette-banque-de-france",
+    "verdict": "trop-categorique",
+    "courtStart": "« Brûler la dette de la Banque de France ne coûterait rien » est trop catégoriqu"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "retraite-cotise-pour-soi",
+    "verdict": "faux",
+    "courtStart": "« Cotiser pour sa retraite plus tard » décrit la capitalisation. En répartition,"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "priorite-nationale-raciste",
+    "verdict": "trop-categorique",
+    "courtStart": "« La priorité nationale, c'est raciste » est trop catégorique. Le code pénal lis"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "accueillir-misere-du-monde",
+    "verdict": "non-etabli",
+    "courtStart": "« La France doit accueillir toute la misère du monde » est un choix. Le 3 décemb"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "en-finir-avec-la-croissance",
+    "verdict": "non-etabli",
+    "courtStart": "« Il faut en finir avec la croissance » est un choix. L'Insee définit le PIB com"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "froid-tue-plus-que-canicule",
+    "verdict": "partiellement-vrai",
+    "courtStart": "Entre 2000 et 2010, Santé publique France attribue 3,9 % de la mortalité au froi"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "niveau-scolaire-seffondre",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. En mathématiques, PISA 2022 place la France à 474, dans la moyenne"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "etrangers-rsa-travaillent-pas",
+    "verdict": "faux",
+    "courtStart": "En 2024, hors étudiants et retraités, 80,1 % sont en emploi. Les étrangers sont "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "fermer-cnews",
+    "verdict": "trop-categorique",
+    "courtStart": "« Il faut fermer CNews » dépasse les décisions. Le 24 juillet 2026, l'Arcom sanc"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "francais-pas-de-racines",
+    "verdict": "trop-categorique",
+    "courtStart": "César divise la Gaule en trois, langues et lois différentes. Le CNRS compte une "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "lumieres-meilleure-periode",
+    "verdict": "non-etabli",
+    "courtStart": "« Les Lumières sont la meilleure période » est un choix. La chasse aux sorcières"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "esclaves-pyramides",
+    "verdict": "trop-categorique",
+    "courtStart": "« Les esclaves ont construit les pyramides » est trop catégorique pour Gizeh. Le"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "milei-recession-echec",
+    "verdict": "partiellement-vrai",
+    "courtStart": "L'INDEC mesure −1,3 % en 2024 et +4,4 % en 2025. L'année 2023 était déjà négativ"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "musulmans-grand-remplacement",
+    "verdict": "trop-categorique",
+    "courtStart": "L'Insee ne compare pas des musulmans à des « Français blancs ». 2021 : 2,3 contr"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "musulmans-8-10-millions-colonisation",
+    "verdict": "trop-categorique",
+    "courtStart": "En 1936, 84 000 Nord-Africains en métropole. En 2025, l'Ifop mesure 6,9 % de mus"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "aides-retraites-poste",
+    "verdict": "partiellement-vrai",
+    "courtStart": "Les retraites de La Poste sont dans le périmètre élargi des aides, pas dans le s"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "peur-attentats-couleur-islamistes",
+    "verdict": "partiellement-vrai",
+    "courtStart": "Le 23 octobre 2026, le parquet antiterroriste ouvre à Trappes une enquête pour a"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "relance-keynesienne-tout-regler",
+    "verdict": "trop-categorique",
+    "courtStart": "« La relance keynésienne va tout régler en France » est trop catégorique. En 198"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "taxe-zucman-californie-prouve",
+    "verdict": "partiellement-vrai",
+    "courtStart": "Plutôt vrai sur le fond du risque (même famille d'impôt fortune, anticipation, l"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "slug": "ame-coute-fortune",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Coût réel AME ~1,47 Md€ en 2025 (Sénat / Cour des comptes) — réel,"
+  },
+  {
+    "file": "poncifs-viraux.ts",
+    "slug": "tchernobyl-nucleaire-tue-enormement",
+    "verdict": "tres-exagere",
+    "courtStart": "Très exagéré. Des morts et des cancers de la thyroïde sont documentés. Mais Tche"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "augmenter-le-smic",
+    "verdict": "trop-categorique",
+    "courtStart": "« Il faut fortement augmenter le SMIC » est un choix, pas une mesure. 1er juin 2"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "immigration-insecurite",
+    "verdict": "trop-categorique",
+    "courtStart": "« Aucun lien entre immigration et insécurité » est trop absolu. SSMSI, 2024 : ét"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "riches-impots",
+    "verdict": "faux",
+    "courtStart": "« Les riches ne paient pas d'impôts » est faux pour l'impôt sur le revenu. DGFiP"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "racisme-structurel",
+    "verdict": "non-etabli",
+    "courtStart": "« Pays structurellement raciste » n'est pas un indice de l'Insee. Testing Dares,"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "ecart-salarial",
+    "verdict": "tres-exagere",
+    "courtStart": "« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas à l'Insee."
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "retraites-pauvres",
+    "verdict": "faux",
+    "courtStart": "« Les retraités sont les plus pauvres » est faux. Insee, 2024, France métropolit"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "nucleaire-marginal",
+    "verdict": "faux",
+    "courtStart": "« Le nucléaire est marginal » est faux pour l'électricité. RTE, 2025 : 373 TWh, "
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "pays-le-plus-taxe",
+    "verdict": "tres-exagere",
+    "courtStart": "« La France est le pays le plus taxé du monde » dépasse le champ de l'OCDE. 2024"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "plus-d-industrie",
+    "verdict": "faux",
+    "courtStart": "« La France n'a plus d'industrie » est faux. Insee, 2025 provisoire : 358,5 Md€ "
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "immigres-rapportent",
+    "verdict": "partiellement-vrai",
+    "courtStart": "« Ils rapportent plus qu'ils ne coûtent » change de signe selon la colonne. OCDE"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "immigres-rapportent",
+    "verdict": "partiellement-vrai",
+    "kind": "arg-judgment",
+    "judgment": "vrai ou faux selon la colonne"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "insecurite-sentiment",
+    "verdict": "faux",
+    "courtStart": "« L'insécurité n'est qu'un sentiment » est faux. Insee, enquête VRS 2024, faits "
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "attentats-islam",
+    "verdict": "trop-categorique",
+    "courtStart": "« Les attentats n'ont rien à voir avec l'islam » est trop catégorique. Europol, "
+  }
+]

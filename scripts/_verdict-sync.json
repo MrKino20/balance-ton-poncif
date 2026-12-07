@@ -1,0 +1,310 @@
+[
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "boomers-tout-vole",
+    "verdict": "non-etabli",
+    "court": "Jugement de valeur déguisé en fait. Aucune série ne « prouve un vol » générationnel. Des écarts existent (logement, patrimoine) : ce n'est p",
+    "argStart": "« Les boomers ont tout pris, les jeunes n'auront rien » est un jugement stérile. Des écarts se mesur"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "jeunes-tous-feignants",
+    "verdict": "non-etabli",
+    "court": "Jugement de valeur total (« tous »). Contredit par l'existence même de l'emploi salarié jeune et des formations. Aucune série ne valide « to",
+    "argStart": "« Les jeunes sont tous des feignants assistés » est un jugement stérile. Le « tous » casse toute sér"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "ecologie-religion-bobos",
+    "verdict": "non-etabli",
+    "court": "Jugement de valeur. Le GIEC et le Haut conseil pour le climat publient des faits physiques ; « religion de bobos » n'y figure pas. Slogan qu",
+    "argStart": "« L'écologie c'est une religion de bobos » est un jugement stérile. Les séries climatiques existent."
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "democratie-arnaque-chef",
+    "verdict": "non-etabli",
+    "court": "Jugement de valeur. Les élections françaises sont organisées et contrôlées ; « arnaque » n'est pas un résultat d'urne. « Chef fort » est une",
+    "argStart": "« La démocratie c'est une arnaque, il faut un chef fort » est un jugement stérile. Préférence de rég"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "etat-forcement-pourri",
+    "verdict": "non-etabli",
+    "court": "Jugement total. Routes, écoles, hôpitaux, justice, stats publiques existent. « Tout » + « forcément pourri » n'est pas une évaluation : c'es",
+    "argStart": "« Tout ce qui vient de l'État est forcément pourri » est un jugement stérile. Auditez une politique "
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "riches-exproprier-vol",
+    "verdict": "non-etabli",
+    "court": "Jugement de valeur. Le droit de propriété est constitutionnel ; « fortune = vol » n'est pas un résultat fiscal. On peut taxer davantage : ce",
+    "argStart": "« Les riches expropriés, fortune = vol » est un jugement stérile. Taxer est un débat chiffrable ; tr"
+  },
+  {
+    "file": "poncifs-caricatures.ts",
+    "slug": "medias-tous-menteurs",
+    "verdict": "non-etabli",
+    "court": "Jugement circulaire. « Tous mentent » sauf l'exception confortable : aucun critère externe. L'Arcom et les corrections de presse existent ; ",
+    "argStart": "« Tous les médias mentent sauf les miens » est un jugement circulaire stérile. Aucun test possible. "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "police-raciste-systemique",
+    "verdict": "non-etabli",
+    "court": "« Systémiquement » est un jugement. L'article 12 dit qu'une force publique est nécessaire pour garantir les droits. Il ne mesure ni le racis",
+    "argStart": "« La police est raciste et systémiquement violente » est un jugement. L'article 12 dit qu'une force "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "violences-policieres-vrai-probleme",
+    "verdict": "non-etabli",
+    "court": "« Le vrai problème » classe des sujets. Aucune série ouverte ne range les violences policières au-dessus des homicides, des atteintes ou d'a",
+    "argStart": "« Les violences policières sont le vrai problème de la France » est un jugement de priorité. L'artic"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "justice-laxiste-ou-severe",
+    "verdict": "non-etabli",
+    "court": "« Laxiste » et « trop sévère avec les pauvres » sont deux jugements opposés. Aucune série de peines, ni par revenu, n'est ouverte dans cette",
+    "argStart": "« La justice est laxiste, ou trop sévère avec les pauvres » sont deux jugements. Aucune série de pei"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "desarmer-la-police",
+    "verdict": "non-etabli",
+    "court": "« Il faut » est un choix. L'article 12 dit qu'une force publique est nécessaire. Il ne dit pas si elle est armée. « Délit de faciès » n'est ",
+    "argStart": "« Il faut désarmer la police et supprimer le délit de faciès » est un choix. L'article 12 pose une f"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "assimilation-depassee-raciste",
+    "verdict": "partiellement-faux",
+    "court": "« Dépassée » se heurte au code. L'article 21-24, en vigueur, exige l'assimilation à la communauté française pour être naturalisé. « Raciste ",
+    "argStart": "« L'assimilation est une notion dépassée et raciste » est en partie fausse. L'article 21-24 exige en"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "parler-immigration-jeu",
+    "verdict": "non-etabli",
+    "court": "« Faire le jeu » est une intention. L'article 11 protège la libre communication. L'Insee publie la part d'immigrés. Ni l'un ni l'autre ne di",
+    "argStart": "« Parler d'immigration, c'est faire le jeu d'un camp » est un jugement. L'article 11 protège la libr"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "medias-service-du-capital",
+    "verdict": "non-etabli",
+    "court": "« Au service du capital » est une intention. L'Arcom publie des temps de parole et une liste d'éditeurs. Elle ne dit pas pour qui ces éditeu",
+    "argStart": "« Les médias dominants sont au service du capital » est un jugement. L'Arcom liste des éditeurs et s"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "patriarcat-toutes-inegalites",
+    "verdict": "non-etabli",
+    "court": "« Toutes » et « explique » font d'un mot la cause unique. Aucune série ouverte ne nomme le patriarcat comme la variable qui rend compte de c",
+    "argStart": "« Le patriarcat explique toutes les inégalités » est un jugement. Des écarts existent dans d'autres "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "ecriture-inclusive-progres",
+    "verdict": "non-etabli",
+    "court": "« Progrès » est un jugement. La circulaire du 21 novembre 2017 demande de ne pas utiliser l'écriture inclusive dans les textes du Journal of",
+    "argStart": "« L'écriture inclusive est un progrès » est un jugement. La circulaire du 21 novembre 2017 demande d"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "hommes-structurellement-dominants",
+    "verdict": "non-etabli",
+    "court": "« Structurellement » et « dominants » font un seul rang. Aucun indice ouvert ne classe les hommes au-dessus dans tous les domaines. L'égalit",
+    "argStart": "« Les hommes sont structurellement dominants » est un jugement. L'égalité devant la loi ne mesure pa"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "capitalisme-tous-les-maux",
+    "verdict": "non-etabli",
+    "court": "« Tous les maux » est un jugement. L'Insee définit le PIB comme la valeur ajoutée des unités résidentes. Ce compte ne nomme pas une cause un",
+    "argStart": "« Le capitalisme est la cause de tous les maux » est un jugement. L'Insee définit le PIB comme la va"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "patrons-tous-exploiteurs",
+    "verdict": "non-etabli",
+    "court": "« Tous » et « exploiteurs » sont un jugement. Le SMIC est un plancher de salaire, 12,31 € brut de l'heure au 1er juin 2026. Il ne classe pas",
+    "argStart": "« Les patrons sont tous des exploiteurs » est un jugement. Le SMIC est un plancher : 12,31 € brut de"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "dette-on-se-doit-a-nous-memes",
+    "verdict": "partiellement-faux",
+    "court": "« À nous-mêmes » est faux pour la majorité du stock. Agence France Trésor, 31 décembre 2025 : les non-résidents détiennent 55,1 % de la dett",
+    "argStart": "« On se doit la dette à nous-mêmes » est faux pour la majorité du stock négociable. Au 31 décembre 2"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "ruissellement-ne-marche-pas",
+    "verdict": "non-etabli",
+    "court": "« Ne marche pas » juge un mécanisme. L'Insee, début 2024, donne la répartition du patrimoine : le 1 % en détient 15,4 %. Cette part n'est pa",
+    "argStart": "« Le ruissellement ne marche pas » est un jugement. L'Insee mesure, début 2024, que le 1 % détient 1"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "universalisme-leurre",
+    "verdict": "non-etabli",
+    "court": "« Leurre » est un jugement. L'article 1er pose l'égalité devant la loi sans distinction d'origine, de race ou de religion. Il ne dit pas si ",
+    "argStart": "« L'universalisme républicain est un leurre » est un jugement. L'article 1er pose l'égalité devant l"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "france-coloniale-page",
+    "verdict": "non-etabli",
+    "court": "« N'a jamais tourné la page » est un jugement. Les Archives nationales écrivent que le décret du 27 avril 1848 abolit l'esclavage et ne marq",
+    "argStart": "« La France est un pays colonial qui n'a jamais tourné la page » est un jugement. Les Archives natio"
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "climat-justifie-decroissance",
+    "verdict": "non-etabli",
+    "court": "« Justifie » est un choix. L'Insee définit le PIB comme la valeur ajoutée de l'année. Une autre fiche tient l'écart de température. Ni l'un ",
+    "argStart": "« L'urgence climatique justifie la décroissance » est un jugement. L'Insee définit le PIB comme une "
+  },
+  {
+    "file": "poncifs-lacunes.ts",
+    "slug": "macron-extreme-droite",
+    "verdict": "non-etabli",
+    "court": "Les deux étiquettes sont des jugements. L'article 5 dit que le président veille au respect de la Constitution. L'article 88-1 dit que la Rép",
+    "argStart": "« Macron est un président d'extrême droite, ou mondialiste » est un jugement. L'article 5 décrit la "
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "musulmans-france-respect-republique",
+    "verdict": "trop-categorique",
+    "court": "« Ne respectent pas » vise le groupe entier. TeO2, 18-59 ans, 2019-2020 : 58 % des musulmans prient au moins une fois par semaine, 21 % jama",
+    "argStart": "« Les musulmans en France ne respectent pas la République » vise un groupe entier. TeO2, 18-59 ans, "
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "moderniser-islam-plus-musulman",
+    "verdict": "non-etabli",
+    "court": "« Vrai » n'est pas une case. Le verset 15, 9 dit le Coran gardé. Le verset 2, 106 dit qu'un verset peut être abrogé. TeO2 note une affiliati",
+    "argStart": "« Ceux qui modernisent l'islam ne sont pas de vrais musulmans » note des personnes. Le verset 15, 9 "
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "voile-interdit-discriminatoire",
+    "verdict": "trop-categorique",
+    "court": "Deux lois, deux objets. 15 mars 2004 : signes ostensibles à l'école publique. 11 octobre 2010 : dissimuler son visage dans l'espace public. ",
+    "argStart": "« Interdire le voile à l'école ou dans l'espace public est discriminatoire » fond deux lois. Le 15 m"
+  },
+  {
+    "file": "poncifs-manquants.ts",
+    "slug": "freres-musulmans-marginaux",
+    "verdict": "non-etabli",
+    "court": "Le 21 mai 2025, l'Intérieur publie un rapport sur les Frères musulmans et l'islamisme politique. La page de publication ne donne pas l'effec",
+    "argStart": "« Les Frères musulmans sont marginaux et n'ont aucune influence » n'est pas tranché par la page ouve"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "accueillir-misere-du-monde",
+    "verdict": "non-etabli",
+    "court": "« La France doit accueillir toute la misère du monde » est un choix. Le 3 décembre 1989, Michel Rocard dit l'inverse : « Nous ne pouvons pas",
+    "argStart": "« La France doit accueillir toute la misère du monde » est un choix, pas une mesure. Le 3 décembre 1"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "en-finir-avec-la-croissance",
+    "verdict": "non-etabli",
+    "court": "« Il faut en finir avec la croissance » est un choix. L'Insee définit le PIB comme la valeur ajoutée nouvelle des unités résidentes. Ce comp",
+    "argStart": "« Il faut en finir avec la croissance » est un choix. L'Insee définit le PIB comme la valeur ajoutée"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "froid-tue-plus-que-canicule",
+    "verdict": "partiellement-vrai",
+    "court": "Entre 2000 et 2010, Santé publique France attribue 3,9 % de la mortalité au froid et 1,2 % à la chaleur, sur 18 zones. Ce n'est pas le bilan",
+    "argStart": "« Le froid tue bien plus que la canicule » reprend un bilan réel et le fige. SPF 2000–2010 : 3,9 % v"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "lumieres-meilleure-periode",
+    "verdict": "non-etabli",
+    "court": "« Les Lumières sont la meilleure période » est un choix. La chasse aux sorcières de masse naît à la fin du Moyen Âge et culmine entre 1580 e",
+    "argStart": "« La France des Lumières est la meilleure des périodes » est un choix. Aucune série lue ne classe le"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "milei-recession-echec",
+    "verdict": "partiellement-vrai",
+    "court": "L'INDEC mesure −1,3 % en 2024 et +4,4 % en 2025. L'année 2023 était déjà négative. En janvier 2024, le FMI inscrivait environ −2,8 % pour 20",
+    "argStart": "« La politique de Milei est un échec, ils sont entrés en récession » retient une année réelle et en "
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "musulmans-grand-remplacement",
+    "verdict": "trop-categorique",
+    "court": "L'Insee ne compare pas des musulmans à des « Français blancs ». 2021 : 2,3 contre 1,7. Filles de deux parents maghrébins : 2,0, contre 1,9. ",
+    "argStart": "« Les musulmans font le grand remplacement, car ils font plus d'enfants que les Français blancs » no"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "musulmans-8-10-millions-colonisation",
+    "verdict": "trop-categorique",
+    "court": "En 1936, 84 000 Nord-Africains en métropole. En 2025, l'Ifop mesure 6,9 % de musulmans parmi les 15 ans et plus. Aucune page ouverte ne publ",
+    "argStart": "« Il n'y avait quasiment pas de musulmans il y a un siècle, ils sont 8 à 10 millions, c'est une colo"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "aides-retraites-poste",
+    "verdict": "partiellement-vrai",
+    "court": "Les retraites de La Poste sont dans le périmètre élargi des aides, pas dans le socle. 2024 : 4,85 Md€ pour La Poste, 3,02 pour Orange, sur 1",
+    "argStart": "« Dans les aides aux entreprises, il y a les retraites des gens de la Poste » dépend du total que l'"
+  },
+  {
+    "file": "poncifs-suite.ts",
+    "slug": "peur-attentats-couleur-islamistes",
+    "verdict": "partiellement-vrai",
+    "court": "Le 23 octobre 2026, le parquet antiterroriste ouvre à Trappes une enquête pour assassinat terroriste, circonstance de race, d'ethnie, de nat",
+    "argStart": "« On a peur des attentats pour la couleur » dit une peur. Le 23 octobre 2026, le parquet national an"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "augmenter-le-smic",
+    "verdict": "trop-categorique",
+    "court": "« Il faut fortement augmenter le SMIC » est un choix, pas une mesure. 1er juin 2026 : 12,31 € brut de l'heure. En 2024, ce minimum vaut 62,5",
+    "argStart": "« Il faut fortement augmenter le SMIC » est un choix politique, pas un fait. Au 1er juin 2026, le SM"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "immigration-insecurite",
+    "verdict": "trop-categorique",
+    "court": "« Aucun lien entre immigration et insécurité » est trop absolu. SSMSI, 2024 : étrangers = 8 % de la population de ce bilan, 39 % des mis en ",
+    "argStart": "« L'immigration n'a aucun lien avec l'insécurité » est plus absolu que les statistiques publiées. Bi"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "racisme-structurel",
+    "verdict": "non-etabli",
+    "court": "« Pays structurellement raciste » n'est pas un indice de l'Insee. Testing Dares, 2019-2021 : 33,3 % de rappels pour un CV à consonance franç",
+    "argStart": "« La France est un pays raciste structurel » n'est pas un chiffre officiel : l'Insee et la Dares ne "
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "ecart-salarial",
+    "verdict": "tres-exagere",
+    "court": "« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas à l'Insee. Secteur privé, 2024 : écart de revenu 21,8 %, 14,0 % à temp",
+    "argStart": "« Les femmes gagnent 25 % de moins à travail égal » ne correspond pas aux mesures de l'Insee. Secteu"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "pays-le-plus-taxe",
+    "verdict": "tres-exagere",
+    "court": "« La France est le pays le plus taxé du monde » dépasse le champ de l'OCDE. 2024, provisoire : 43,5 % du PIB, 2e sur 38, derrière le Danemar",
+    "argStart": "« La France est le pays le plus taxé au monde » dépasse le classement publié. OCDE, Revenue Statisti"
+  },
+  {
+    "file": "poncifs.ts",
+    "slug": "immigres-rapportent",
+    "verdict": "partiellement-vrai",
+    "court": "« Ils rapportent plus qu'ils ne coûtent » change de signe selon la colonne. OCDE, France, nés à l'étranger, 2006-2018 : +1,02 % du PIB (post",
+    "argStart": "« Les immigrés rapportent plus qu'ils ne coûtent » est vrai ou faux selon la colonne. OCDE, Perspect"
+  }
+]
