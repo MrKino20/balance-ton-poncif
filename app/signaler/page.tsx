@@ -5,7 +5,7 @@ import { getPoncifs } from "@/lib/poncifs";
 export const metadata: Metadata = {
   title: "Signaler ou proposer",
   description:
-    "Signaler une erreur, enrichir une fiche, ou proposer un poncif manquant. Le rapport n'est pas stocké sur le serveur.",
+    "Signaler une erreur, enrichir une fiche, ou proposer un poncif manquant. Envoi via Netlify Forms.",
   alternates: { canonical: "/signaler" },
 };
 
@@ -34,8 +34,7 @@ export default async function SignalerPage({
       </h1>
       <p className="mt-5 text-base leading-relaxed text-mist">
         Trois portes. Corriger un chiffre ou un lien. Enrichir une fiche (source, angle, repère international). Ou
-        balancer un poncif qui circule et qui n&apos;a pas encore de dossier. Rien n&apos;est stocké ici : le formulaire
-        prépare un texte à coller / envoyer.
+        balancer un poncif qui circule et qui n&apos;a pas encore de dossier. L&apos;envoi arrive dans Netlify Forms.
       </p>
       <ul className="mt-5 space-y-2 text-sm leading-relaxed text-mute">
         <li>
