@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Netlify Forms detection</title>
+  </head>
+  <body>
+    <!--
+      Formulaire HTML statique pour que Netlify détecte les champs au build
+      (le vrai UI est le React de /signaler — mêmes name=).
+    -->
+    <form name="contribution" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contribution" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="kind" />
+      <input type="text" name="slug" />
+      <input type="text" name="fiche_title" />
+      <input type="text" name="phrase" />
+      <input type="url" name="source" />
+      <textarea name="message"></textarea>
+      <input type="email" name="email" />
+      <textarea name="report"></textarea>
+    </form>
+  </body>
+</html>

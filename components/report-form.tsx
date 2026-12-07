@@ -124,7 +124,8 @@ export function ReportForm({
         body.append(key, String(value));
       }
 
-      const response = await fetch("/signaler", {
+      // Next.js : POST vers le HTML statique (pas /signaler), sinon Forms ne reçoit rien.
+      const response = await fetch("/__forms.html", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: body.toString(),
@@ -181,14 +182,8 @@ export function ReportForm({
   }
 
   return (
-    <form
-      name={FORM_NAME}
-      method="POST"
-      data-netlify="true"
-      data-netlify-honeypot="bot-field"
-      onSubmit={onSubmit}
-      className="grid w-full min-w-0 gap-5"
-    >
+    <form name={FORM_NAME} method="POST" onSubmit={onSubmit} className="grid w-full min-w-0 gap-5">
+
       <input type="hidden" name="form-name" value={FORM_NAME} />
       <input type="hidden" name="kind" value={kind} />
       <input type="hidden" name="fiche_title" value={needsFiche ? ficheTitle : ""} />
