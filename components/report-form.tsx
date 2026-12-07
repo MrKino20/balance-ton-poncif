@@ -308,9 +308,8 @@ export function ReportForm({
       </div>
 
       <p className="text-sm leading-relaxed text-mute">
-        L&apos;envoi passe par <span className="text-mist">Netlify Forms</span> (formulaire « contribution »). Une
-        opinion sans source reste une opinion — pour une erreur, cite la page ; pour un nouveau poncif, la phrase exacte
-        suffit pour démarrer.
+        Une opinion sans source reste une opinion — pour une erreur, cite la page ; pour un nouveau poncif, la phrase
+        exacte suffit pour démarrer.
       </p>
     </form>
   );
