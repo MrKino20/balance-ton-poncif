@@ -44,8 +44,8 @@ export default async function SignalerPage({
           <span className="text-paper">Enrichir</span> — une primaire manque, un ailleurs utile, un angle mort.
         </li>
         <li>
-          <span className="text-paper">Nouveau poncif</span> — la phrase exacte suffit pour démarrer ; les sources
-          viennent ensuite.
+          <span className="text-paper">Nouveau poncif</span> — la phrase exacte + au moins une source viable
+          (lien http/https).
         </li>
       </ul>
       <div className="mt-8 w-full min-w-0">

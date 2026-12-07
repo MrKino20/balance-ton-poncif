@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { Minus, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Poncif } from "@/lib/types";
 import { SITE } from "@/lib/utils";
@@ -8,6 +9,7 @@ import { SITE } from "@/lib/utils";
 export type ContributionKind = "erreur" | "enrichir" | "nouveau";
 
 const FORM_NAME = "contribution";
+const MAX_SOURCES = 5;
 
 const KINDS: { id: ContributionKind; label: string; hint: string }[] = [
   {
@@ -31,6 +33,15 @@ function kindLabel(kind: ContributionKind) {
   return KINDS.find((item) => item.id === kind)?.label ?? kind;
 }
 
+function isViableSourceUrl(raw: string) {
+  try {
+    const url = new URL(raw.trim());
+    return (url.protocol === "https:" || url.protocol === "http:") && Boolean(url.hostname.includes("."));
+  } catch {
+    return false;
+  }
+}
+
 export function ReportForm({
   poncifs,
   initialSlug,
@@ -47,7 +58,7 @@ export function ReportForm({
     initialSlug && poncifs.some((item) => item.slug === initialSlug) ? initialSlug : poncifs[0]?.slug ?? "",
   );
   const [phrase, setPhrase] = useState("");
-  const [sourceUrl, setSourceUrl] = useState("");
+  const [sources, setSources] = useState<string[]>([""]);
   const [message, setMessage] = useState("");
   const [emailAddress, setEmailAddress] = useState("");
   const [error, setError] = useState("");
@@ -55,6 +66,7 @@ export function ReportForm({
 
   const needsFiche = kind === "erreur" || kind === "enrichir";
   const ficheTitle = poncifs.find((item) => item.slug === slug)?.title ?? slug;
+  const cleanedSources = sources.map((item) => item.trim()).filter(Boolean);
 
   const report = useMemo(() => {
     const lines = [`Contribution — ${SITE.name}`, `Type : ${kindLabel(kind)}`];
@@ -66,14 +78,27 @@ export function ReportForm({
     }
 
     lines.push(
-      `Source / piste : ${sourceUrl || "non précisée"}`,
+      `Sources :`,
+      ...(cleanedSources.length ? cleanedSources.map((url, index) => `  ${index + 1}. ${url}`) : ["  (aucune)"]),
       `Contact : ${emailAddress || "non précisé"}`,
       "",
       message.trim(),
     );
 
     return lines.join("\n");
-  }, [emailAddress, ficheTitle, kind, message, needsFiche, phrase, slug, sourceUrl]);
+  }, [cleanedSources, emailAddress, ficheTitle, kind, message, needsFiche, phrase, slug]);
+
+  function updateSource(index: number, value: string) {
+    setSources((prev) => prev.map((item, i) => (i === index ? value : item)));
+  }
+
+  function addSource() {
+    setSources((prev) => (prev.length >= MAX_SOURCES ? prev : [...prev, ""]));
+  }
+
+  function removeSource(index: number) {
+    setSources((prev) => (prev.length <= 1 ? prev : prev.filter((_, i) => i !== index)));
+  }
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -97,8 +122,15 @@ export function ReportForm({
       return;
     }
 
-    if (sourceUrl && !/^https?:\/\//i.test(sourceUrl)) {
-      setError("L'adresse de la source doit commencer par https://");
+    if (cleanedSources.length === 0) {
+      setError("Ajoutez au moins une source viable (lien http/https vers une page concrète).");
+      setStatus("idle");
+      return;
+    }
+
+    const invalid = cleanedSources.find((url) => !isViableSourceUrl(url));
+    if (invalid) {
+      setError(`Source non viable : « ${invalid} ». Utilisez une URL complète (https://…).`);
       setStatus("idle");
       return;
     }
@@ -108,12 +140,13 @@ export function ReportForm({
 
     const form = event.currentTarget;
     const formData = new FormData(form);
+    const sourceJoined = cleanedSources.join("\n");
     formData.set("form-name", FORM_NAME);
     formData.set("kind", kind);
     formData.set("slug", needsFiche ? slug : "");
     formData.set("fiche_title", needsFiche ? ficheTitle : "");
     formData.set("phrase", needsFiche ? "" : phrase.trim());
-    formData.set("source", sourceUrl.trim());
+    formData.set("source", sourceJoined);
     formData.set("message", message.trim());
     formData.set("email", emailAddress.trim());
     formData.set("report", report);
@@ -124,7 +157,6 @@ export function ReportForm({
         body.append(key, String(value));
       }
 
-      // Next.js : POST vers le HTML statique (pas /signaler), sinon Forms ne reçoit rien.
       const response = await fetch("/__forms.html", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
@@ -137,7 +169,7 @@ export function ReportForm({
 
       setStatus("ok");
       setPhrase("");
-      setSourceUrl("");
+      setSources([""]);
       setMessage("");
       setEmailAddress("");
     } catch {
@@ -154,21 +186,21 @@ export function ReportForm({
       ? "Le chiffre, la page, et ce que la source dit à la place."
       : kind === "enrichir"
         ? "Ex. : ajouter telle page OCDE / OMS, préciser un périmètre, ouvrir un angle mort…"
-        : "Où ça circule, pourquoi c'est trompeur, et une piste de source si vous en avez une.";
+        : "Où ça circule, pourquoi c'est trompeur.";
 
   const sourceLabel =
     kind === "erreur"
-      ? "Lien vers la source qui contredit la fiche"
+      ? "Source qui contredit la fiche (obligatoire)"
       : kind === "enrichir"
-        ? "Lien utile à intégrer (facultatif)"
-        : "Piste de source primaire (facultatif)";
+        ? "Source primaire à intégrer (obligatoire)"
+        : "Source / piste primaire (obligatoire)";
 
   if (status === "ok") {
     return (
       <div className="rounded-3xl border border-accent/40 bg-accent/10 p-6 sm:p-8">
         <p className="font-display text-xl font-extrabold tracking-tight text-paper">Merci — c&apos;est envoyé.</p>
         <p className="mt-2 text-sm leading-relaxed text-mist">
-          Ta contribution est arrivée dans Netlify Forms. On la lira dès que possible.
+          Ta contribution est arrivée. On la lira dès que possible.
         </p>
         <button
           type="button"
@@ -183,11 +215,11 @@ export function ReportForm({
 
   return (
     <form name={FORM_NAME} method="POST" onSubmit={onSubmit} className="grid w-full min-w-0 gap-5">
-
       <input type="hidden" name="form-name" value={FORM_NAME} />
       <input type="hidden" name="kind" value={kind} />
       <input type="hidden" name="fiche_title" value={needsFiche ? ficheTitle : ""} />
       <input type="hidden" name="report" value={report} />
+      <input type="hidden" name="source" value={cleanedSources.join("\n")} />
 
       <p className="hidden" aria-hidden="true">
         <label>
@@ -257,17 +289,43 @@ export function ReportForm({
       {!needsFiche ? <input type="hidden" name="slug" value="" /> : null}
       {needsFiche ? <input type="hidden" name="phrase" value="" /> : null}
 
-      <label className="grid w-full min-w-0 gap-2 text-sm">
+      <div className="grid w-full min-w-0 gap-2 text-sm">
         <span className="text-mist">{sourceLabel}</span>
-        <input
-          name="source"
-          value={sourceUrl}
-          onChange={(event) => setSourceUrl(event.target.value)}
-          placeholder="https://www.insee.fr/..."
-          inputMode="url"
-          className="h-12 w-full min-w-0 rounded-2xl border border-line bg-panel px-3 text-paper placeholder:text-mute"
-        />
-      </label>
+        <div className="grid gap-2">
+          {sources.map((value, index) => (
+            <div key={index} className="flex min-w-0 items-center gap-2">
+              <input
+                value={value}
+                onChange={(event) => updateSource(index, event.target.value)}
+                placeholder="https://www.insee.fr/..."
+                inputMode="url"
+                required={index === 0}
+                className="h-12 min-w-0 flex-1 rounded-2xl border border-line bg-panel px-3 text-paper placeholder:text-mute"
+              />
+              {sources.length > 1 ? (
+                <button
+                  type="button"
+                  onClick={() => removeSource(index)}
+                  className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-line text-mute transition hover:border-amber hover:text-amber"
+                  aria-label={`Retirer la source ${index + 1}`}
+                >
+                  <Minus className="h-4 w-4" aria-hidden />
+                </button>
+              ) : null}
+            </div>
+          ))}
+        </div>
+        {sources.length < MAX_SOURCES ? (
+          <button
+            type="button"
+            onClick={addSource}
+            className="inline-flex h-10 w-fit items-center gap-1.5 rounded-full border border-line px-3 text-xs font-semibold text-mist transition hover:border-accent hover:text-paper"
+          >
+            <Plus className="h-3.5 w-3.5" aria-hidden />
+            Ajouter une source
+          </button>
+        ) : null}
+      </div>
 
       <label className="grid w-full min-w-0 gap-2 text-sm">
         <span className="text-mist">{messageLabel}</span>
@@ -308,8 +366,8 @@ export function ReportForm({
       </div>
 
       <p className="text-sm leading-relaxed text-mute">
-        Une opinion sans source reste une opinion — pour une erreur, cite la page ; pour un nouveau poncif, la phrase
-        exacte suffit pour démarrer.
+        Une opinion sans source reste une opinion — au moins un lien http/https concret est requis (Insee, OMS, Anses,
+        page officielle…). Tu peux en ajouter plusieurs.
       </p>
     </form>
   );
